@@ -1,6 +1,7 @@
+# PDFs oficiais (50 MB): baixe pelos links de dados/fontes_urls.json
+_pdfs/
+__pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
-__pycache__/
-_to_delete/
-trabalho/
+.claude/

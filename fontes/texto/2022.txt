@@ -1,0 +1,5905 @@
+
+===== PAGINA 1 =====
+RESOLUÇÃO Nº 469-CAS/CPAR/UFMS, DE 7 DE MARÇO DE 2023.
+ 
+O CONSELHO DO CÂMPUS DE PARANAÍBA da Fundação
+Universidade Federal de Mato Grosso do Sul, no uso da atribuição que lhe
+confere o art. 7º, inciso VIII, do Regimento Interno das Unidades da
+Administração Setorial da UFMS, e considerando o contido no Processo nº
+23456.000822/2022-51, resolve:
+ 
+Aprovar o Relatório de Autoavaliação Setorial de 2022 do
+Câmpus de Paranaíba, nos termos do Anexo desta Resolução.
+WESLEY RICARDO DE SOUZA FREITAS,
+Presidente.
+ 
+ 
+Documento assinado eletronicamente por Wesley Ricardo
+de Souza Freitas, Presidente de Conselho, em
+07/03/2023, às 15:21, conforme horário oficial de Mato
+Grosso do Sul, com fundamento no § 3º do art. 4º do
+Decreto nº 10.543, de 13 de novembro de 2020.
+A autenticidade deste documento pode ser conferida no site
+https://sei.ufms.br/sei/controlador_externo.php?
+acao=documento_conferir&id_orgao_acesso_externo=0,
+informando o código verificador 3897772 e o código CRC
+03E78038.
+CONSELHO DO CÂMPUS DE PARANAÍBA
+Av. Pedro Pedrossian, 725 - Bairro Universitário
+Fone: (67)3669-0102
+CEP 79500-000 - Paranaíba - MS
+Referência: Processo nº 23456.000822/2022-51
+SEI nº 3897772
+Resolução 469 (3897772)         SEI 23456.000822/2022-51 / pg. 1
+08/03/2023
+N° 8001
+Pg. 125
+
+===== PAGINA 2 =====
+ 
+ 
+ 
+ 
+Câmpus de Paranaíba 
+ 
+ 
+ 
+RELATÓRIO DE AUTOAVALIAÇÃO SETORIAL 
+2022 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CAMPO GRANDE, MS 
+Março de 2023
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 2
+08/03/2023
+N° 8001
+Pg. 126
+
+===== PAGINA 3 =====
+2 
+ 
+DIRETOR DA UNIDADE SETORIAL 
+Prof. Wesley Ricardo de Souza Freitas 
+ 
+COMISSÃO SETORIAL DE AVALIAÇÃO 
+PORTARIA Nº 13-CPAR/UFMS, DE 15 DE FEVEREIRO DE 2023 
+ 
+Professores: 
+Ana Izabel Passarella Teixeira 
+Camila Bellini Colussi Macedo 
+Ricardo José dos Santos 
+ 
+Técnicos-administrativos: 
+Anahi Souto Vieira 
+Anderson da Silva Nascimento 
+ 
+Estudantes: 
+Augusto Gonçalves da Silva 
+Érica Vitória Palhares Supriano 
+Mariaine Honorata Freitas Campos 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 3
+08/03/2023
+N° 8001
+Pg. 127
+
+===== PAGINA 4 =====
+3 
+ 
+SUMÁRIO 
+ 
+ 
+1. 
+INTRODUÇÃO ............................................................................................................................ 8 
+2. 
+PROCESSO DE AVALIAÇÃO INSTITUCIONAL ................................................................................ 8 
+2.1 
+O processo de Autoavaliação na Unidade Setorial ............................................................................. 9 
+2.2 
+Percepção da comunidade universitária em relação ao Processo de autoavaliação Institucional 10 
+3. 
+UNIDADE SETORIAL ................................................................................................................. 11 
+3.1 
+Dados gerais ....................................................................................................................................... 11 
+3.2 
+Planejamento do desenvolvimento da UAS ..................................................................................... 12 
+3.2.1 
+Percepção da comunidade universitária ........................................................................................... 12 
+3.2.1.1 
+Avaliação das Políticas de desenvolvimento institucional ................................................ 12 
+3.2.1.2 
+Avaliação das Políticas de capacitação e qualificação de servidores ................................ 14 
+3.2.1.3 
+Avaliação do Desempenho do servidor ............................................................................. 15 
+3.2.1.4 
+Avaliação das Políticas de Ensino, Internacionalização, Pesquisa, Inovação Tecnológica e 
+Extensão 17 
+3.3.1.5 
+Avaliação das Políticas de Atendimento aos Estudantes e Egressos ................................ 19 
+3.3.1.6 
+Avaliação da Comunicação da UFMS com a comunidade ................................................. 20 
+3.3.1.7 
+Infraestrutura ...................................................................................................................... 21 
+3.3.1.8 
+Avaliação da Imagem geral da UFMS e seu ambiente ....................................................... 22 
+3.3.1.9 
+Questão aberta geral .......................................................................................................... 23 
+3.4 
+Gestão da Unidade e os processos de avaliação interna.................................................................. 23 
+3.4.1 
+Plano de ação da Unidade ................................................................................................................. 23 
+4. 
+AVALIAÇÃO DOS CURSOS DE GRADUAÇÃO .............................................................................. 30 
+4.1 
+CURSO DE ADMINISTRAÇÃO ............................................................................................................. 30 
+4.1.1 
+Percepção da comunidade Universitária .......................................................................................... 30 
+4.1.1.1 
+Avaliação da Coordenação ................................................................................................. 30 
+4.1.1.2 
+Avaliação das Disciplinas e desempenho dos professores e Estudantes .......................... 32 
+4.1.1.3 
+Questão aberta (estudantes): Disciplinas e desempenho do professor nas disciplinas .. 34 
+4.1.1.4 
+Desempenho estudantil ...................................................................................................... 34 
+4.1.1.5 
+Infraestrutura Física ............................................................................................................ 36 
+4.1.1.6 
+Questão aberta geral .......................................................................................................... 36 
+4.1.2 
+Gestão do curso e os processos de avaliação interna e externa ...................................................... 37 
+4.1.2.1 
+Avaliação interna: Plano de ação do curso ........................................................................ 37 
+4.1.2.2 
+Avaliações Externas ............................................................................................................ 41 
+4.1.2.3 
+Atuação do Colegiado e NDE .............................................................................................. 41 
+4.1.2.4 
+Corpo Docente .................................................................................................................... 41 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 4
+08/03/2023
+N° 8001
+Pg. 128
+
+===== PAGINA 5 =====
+4 
+ 
+4.2 
+CURSO DE MATEMÁTICA ................................................................................................................... 42 
+4.2.1 
+Percepção da comunidade Universitária .......................................................................................... 42 
+4.2.1.1 
+Avaliação da Coordenação ................................................................................................. 42 
+4.2.1.2 
+Avaliação das Disciplinas e desempenho dos professores e Estudantes .......................... 44 
+4.2.1.3 
+Questão aberta (estudantes): Disciplinas e desempenho do professor nas disciplinas .. 45 
+4.2.1.4 
+Desempenho estudantil ...................................................................................................... 46 
+4.2.1.5 
+Infraestrutura Física ............................................................................................................ 48 
+4.2.1.6 
+Questão aberta geral .......................................................................................................... 48 
+4.2.2 
+Gestão do curso e os processos de avaliação interna e externa ...................................................... 48 
+4.2.2.1 
+Avaliação interna: Plano de ação do curso ........................................................................ 48 
+4.2.2.2 
+Avaliações Externas ............................................................................................................ 51 
+4.2.2.3 
+Atuação do Colegiado e NDE .............................................................................................. 51 
+4.2.2.4 
+Corpo Docente .................................................................................................................... 51 
+4.3 
+AVALIAÇÃO DOS CURSOS DE PSICOLOGIA ................................................................................ 52 
+4.3.1 
+Percepção da comunidade universitária ........................................................................................... 52 
+4.3.1.1 
+Coordenação ....................................................................................................................... 52 
+4.3.1.2 
+Avaliação das Disciplinas e desempenho dos professores ................................................ 54 
+4.3.1.3 
+Questão aberta (estudantes): Disciplinas e desempenho do professor nas disciplinas .. 55 
+4.3.1.4 
+Avaliação do Desempenho estudantil ............................................................................... 55 
+4.3.1.5 
+Infraestrutura Física ............................................................................................................ 57 
+4.3.2 
+Gestão do curso e os processos de avaliação interna e externa ...................................................... 58 
+4.3.2.1 
+Planejamento Estratégico ................................................................................................... 58 
+4.3.2.2 
+Avaliações Externas ............................................................................................................ 60 
+4.3.2.3 
+Atuação do Colegiado e NDE .............................................................................................. 60 
+4.3.2.4 
+Corpo Docente .................................................................................................................... 60 
+5 
+BALANÇO CRÍTICO      ............................................................................................................... 61 
+6 
+CONSIDERAÇÕES FINAIS .......................................................................................................... 61 
+7 
+REFERÊNCIAS .......................................................................................................................... 62 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 5
+08/03/2023
+N° 8001
+Pg. 129
+
+===== PAGINA 6 =====
+5 
+ 
+LISTA DE TABELAS 
+ 
+ 
+ 
+Tabela 1 - Adesão dos diferentes segmentos da UAS na Autoavaliação Institucional em 2022....................... 9 
+Tabela 2 - Avaliação do processo de autoavaliação pelos Estudantes. ........................................................... 10 
+Tabela 3 - Avaliação do processo de autoavaliação pelos servidores. ............................................................ 10 
+Tabela 4 - Auxílios recebidos por estudantes da UAS (graduação) em 2022. ................................................. 12 
+Tabela 5 - Avaliação das políticas de desenvolvimento institucional pelos Estudantes. ................................ 13 
+Tabela 6 - Avaliação das políticas de desenvolvimento institucional pelos servidores .................................. 13 
+Tabela 7 - Avaliação das políticas de capacitação e qualificação de servidores pelos professores, 
+coordenadores de curso de graduação e pós-graduação e diretor. ............................................................... 14 
+Tabela 8 - Avaliação das políticas de capacitação e qualificação de servidores pelos técnicos- 
+administrativos. ............................................................................................................................................... 15 
+Tabela 9 - Autoavaliação Professores, coordenadores de graduação e pós-graduação e diretor .................. 15 
+Tabela 10 Autoavaliação técnico-administrativos ........................................................................................... 16 
+Tabela 11 - Avaliação das políticas de ensino pelos professores, coordenadores de curso de graduação e 
+pós-graduação e diretor. ................................................................................................................................. 17 
+Tabela 12 - Avaliação das políticas de ensino pelos técnico-administrativos. ................................................ 18 
+Tabela 13 - Avaliação da política de acompanhamento de egressos pelo diretor e pelos coordenadores de 
+curso de graduação e pós-graduação .............................................................................................................. 19 
+Tabela 14 - Avaliação da política de atendimento aos estudantes pelos professores.................................... 19 
+Tabela 15 - Avaliação da política de atendimento aos estudantes pelos técnico-administrativos. ............... 20 
+Tabela 16 - Avaliação da comunicação da UFMS com a comunidade pelos servidores da Unidade .............. 20 
+Tabela 17 - Avaliação da infraestrutura física pela comunidade da Unidade. ................................................ 21 
+Tabela 18 - Avaliação da imagem geral da UFMS e seu ambiente pelos Estudantes ..................................... 22 
+Tabela 19 - Avaliação da imagem geral da UFMS e seu ambiente pelos Servidores ...................................... 22 
+Tabela 20 - Avaliação da coordenação pelo coordenador (autoavaliação). ................................................... 30 
+Tabela 21 - Avaliação da coordenação pelos estudantes. ............................................................................... 31 
+Tabela 22 - Avaliação das disciplinas e professores pelos Estudantes ............................................................ 32 
+Tabela 23 - Avaliação dos professores quanto ao seu próprio desempenho nas disciplinas ministradas ..... 33 
+Tabela 24 - Avaliação dos Estudantes quando ao próprio desempenho nas disciplinas ................................ 34 
+Tabela 25 - Avaliação do desempenho estudantil quanto às demais atividades acadêmicas ........................ 35 
+Tabela 26 - Avaliação do desempenho dos Estudantes, pelos professores .................................................... 35 
+Tabela 27 - Avaliação da Infraestrutura do curso ........................................................................................... 36 
+Tabela 28 - Avaliação da coordenação pelo coordenador (autoavaliação). ................................................... 42 
+Tabela 29 - Avaliação da coordenação pelos estudantes. ............................................................................... 43 
+Tabela 30 - Avaliação das disciplinas e professores pelos Estudantes ............................................................ 44 
+Tabela 31 - Avaliação dos professores quanto ao seu próprio desempenho nas disciplinas ministradas ..... 45 
+Tabela 32 - Avaliação dos Estudantes quando ao próprio desempenho nas disciplinas ................................ 46 
+Tabela 33 - Avaliação do desempenho estudantil quanto às demais atividades acadêmicas ........................ 46 
+Tabela 34 - Avaliação do desempenho dos Estudantes, pelos professores .................................................... 47 
+Tabela 35 - Avaliação da Infraestrutura do curso ........................................................................................... 48 
+Tabela 36 - Avaliação da coordenação pelo coordenador (autoavaliação). ................................................... 52 
+Tabela 37 - Avaliação da coordenação pelos estudantes. ............................................................................... 53 
+Tabela 38 - Avaliação das disciplinas e professores pelos Estudantes ............................................................ 54 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 6
+08/03/2023
+N° 8001
+Pg. 130
+
+===== PAGINA 7 =====
+6 
+ 
+Tabela 39 - Avaliação dos professores quanto ao seu próprio desempenho nas disciplinas ......................... 55 
+Tabela 40 - Avaliação dos Estudantes quando ao próprio desempenho nas disciplinas ................................ 56 
+Tabela 41 - Avaliação do desempenho estudantil quanto às demais atividades acadêmicas ........................ 56 
+Tabela 42 - Avaliação do desempenho dos Estudantes, pelos professores .................................................... 57 
+Tabela 43 - Infraestrutura do curso ................................................................................................................. 58 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 7
+08/03/2023
+N° 8001
+Pg. 131
+
+===== PAGINA 8 =====
+7 
+ 
+ 
+ 
+Quadros 
+Quadro 1- Informações sobre a UAS e seus cursos...........................................................................................11 
+Quadro 2 - Ações propostas pela direção em 2021 para sanar as fragilidades apontadas e sua situação 
+atual.................................................................................................................................................................23 
+Quadro 3 - Fragilidades (F) e oportunidades de melhoria (O) apontadas por segmento no ano de 2022 e ações 
+propostas para saná-las.................................................................................................................................. 26 
+Quadro 4 - Ações propostas pela Direção para sanar fragilidades apontadas em 2021 e situação 
+atual.................................................................................................................................................................29
+Quadro 5 – Ações propostas pela coordenação do curso de Administração para sanar as fragilidades 
+apontadas em 2021 e sua sitiação atual......................................................................................................... 37 
+Quadro 6 - Fragilidades (F) e oportunidades de melhoria (O) apontadas por segmentos no ano de 2022 e 
+ações proposta para saná-las...........................................................................................................................40 
+Quadro 7 - Ações propostas pela coordenação do curso de Matemática para sanar as fragilidades apontadas 
+em 2021 e sua situação atual...........................................................................................................................49 
+Quando 8 - Fragilidades (F) e oportunidades de melhoria (O) apontadas por segmentos no ano de 2022 e 
+ações proposta para saná-las...........................................................................................................................50 
+Quadro 9 - Ações propostas pela coordenação do curso de Psicologia para sanar as Fragilidades apontadas 
+em 2021 e sua situação atual...........................................................................................................................58 
+Quadro 10 -  Fragilidades (F) e oportunidades de melhoria (O) apontadas por segmento no ano de 2022 e 
+ações propostas para saná-las..........................................................................................................................59 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 8
+08/03/2023
+N° 8001
+Pg. 132
+
+===== PAGINA 9 =====
+8 
+ 
+ 
+ 
+1. 
+INTRODUÇÃO 
+ 
+Este relatório apresenta informações básicas sobre a Unidade Setorial e seus cursos, bem 
+como os resultados da avaliação realizada pela comunidade universitária considerando o ano 
+anterior à publicação do relatório. Os resultados são apresentados em itens que seguem eixos e 
+dimensões de avaliação, conforme definidos no art. 3º da Lei nº 10.861/2004, que subsidiam o RAAI 
+da UFMS, regido pela Nota Técnica nº 65/2014, do Instituto Nacional de Estudos e Pesquisas 
+Educacionais Anísio Teixeira (INEP). Essa nota define o roteiro para relatório institucional, a partir 
+de 5 eixos: Planejamento e Avaliação Institucional; Desenvolvimento Institucional; Políticas 
+Acadêmicas; Políticas de Gestão e Infraestrutura Física. 
+O processo de autoavaliação estimula a comunidade universitária e os gestores a uma 
+reflexão contínua sobre a qualidade das ações institucionais e seus vínculos com as demandas 
+sociais. E o objetivo deste relatório é informar estudantes, professores, técnico-administrativos, 
+coordenadores de cursos e diretores de unidades, bem como gestores da administração central, a 
+percepção da comunidade universitária da Unidade Setorial sobre o desenvolvimento e efetividade 
+das políticas institucionais e da gestão administrativa, tanto no âmbito setorial como geral da 
+universidade, apontando as potencialidades e fragilidades. 
+Os resultados da Autoavaliação Institucional, bem como os relatórios setoriais, subsidiam a 
+CPA na elaboração do Relatório Anual de Autoavaliação Institucional (RAAI) da UFMS, 
+disponibilizado à comunidade e enviado ao Ministério da Educação (MEC). Além disso, os dados 
+gerados são utilizados nos processos de planejamento e de atuação, bem como na priorização de 
+recursos, pelos diferentes níveis de gestão da universidade. 
+ 
+2. 
+PROCESSO DE AVALIAÇÃO INSTITUCIONAL  
+ 
+O processo de avaliação na Unidade é coordenado por sua CSA, sob coordenação geral da 
+CPA, em consonância com a Proposta de Autoavaliação Institucional da UFMS. A CSA foi constituída 
+por meio da Portaria n°107-GAB/CPAR/UFMS, de 28 de novembro de 2022. E tem o seu 
+funcionamento regulamentado pela Resolução COUN n.º 57, de 13 de junho de 2017 da UFMS e são 
+compostas visando assegurar participação de todos os seguimentos da comunidade universitária. 
+Os relatórios dos resultados da autoavaliação institucional, elaborado pela CSA, são enviados 
+por e-mail, além de serem disponibilizados, com acesso público, no site da UAS e da Diavi e mídias 
+sócias da UAS como Facebook e Instagram. Além disso, são realizadas reuniões com a Direção, 
+Coordenações de graduação, professores e estudantes para apresentações dos principais 
+resultados. Depois disso as coordenações realizam reuniões de NDE para discutir os resultados e 
+elaboraram uma devolutiva à CSA com seus planos de ações sobre os aspectos que podem ser 
+melhorados e, também, sobre a concretização e efetividade das ações planejadas anteriormente 
+baseadas na avaliação anterior. Uma devolutiva da Direção da UAS também é solicitada. 
+No ano de 2022, a primeira etapa da Avaliação Institucional, referente à 2022-1, ocorreu de 
+30/05      a 24/06      de 2022, voltada a todos os segmentos acadêmicos: estudantes, professores, 
+coordenadores de cursos, diretores de unidades e técnicos administrativos. A segunda etapa 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 9
+08/03/2023
+N° 8001
+Pg. 133
+
+===== PAGINA 10 =====
+9 
+ 
+ocorreu de 24/10 a 11/11 de 2022, referente à 2022-2, voltada para estudantes e professores. Os 
+questionários foram disponibilizados na página do Sistema de Avaliação Institucional (SIAI). 
+Conforme orientação da CPA-UFMS, seguindo critérios semelhantes aos utilizados pelo MEC 
+ŶasàavaliaçõesàdeàĐuƌsos,àseŵàĐoŶtaƌàasàƌespostasàeŵà͟͞
+NĆoàsei/NĆoàseàapliĐa͟ ,àaspeĐtosàdeàĐadaà
+iteŵà;Ƌuestões/afiƌŵaçõesͿàfoƌaŵàĐoŶsideƌadosàĐoŵoà͞ fƌagilidades͟ àƋuaŶdoàaàŵaioƌàfƌeƋuġŶĐiaàdeà
+respostas se encontrarem nos escores 1 e 2 somados, ĐoŶsideƌadosà Đoŵoà͞ opoƌtuŶidadesà deà
+ŵelhoƌia͟ àƋuaŶdoàaàŵaioƌàfƌeƋuġŶĐiaàestiveƌàŶoàesĐoƌeàϯàeàĐoŶsideƌadosàĐoŵoà͞ ďeŵàavaliados͟ à
+quando a maior frequência estiver nos escores 4 e 5 somados.  Aspectos considerados fragilidades 
+ou oportunidades de melhoria estão relacionados no item ͞ PlaŶoà deà áçĆo͟ ,à juŶtaŵeŶteà Đoŵà asà
+propostas da Direção e das Coordenações de curso para cada aspecto. 
+Nas tabelas apresentadas neste relatório foi utilizada a escala avaliativa onde 5 Concordo 
+totalmente a 1- discordo totalmente, além das opções NA – não se aplica, NQR – não quero 
+responder e NRS – não sei responder. São apresentados ainda os resultados percentuais de acordo 
+com as respostas da comunidade universitária.  
+O acesso aos dados este ano estava mais fácil, a modificação dos gráficos para tabela facilitou 
+a visualização dos resultados. Tivemos dificuldade na elaboração do relatório pois a nossa comissão 
+foi alterada, permanecendo apenas um integrante da comissão anterior.  
+ 
+2.1 
+O processo de Autoavaliação na Unidade Setorial 
+ 
+A adesão da comunidade universitária da UAS em 2022 está apresentada a seguir. 
+ 
+Tabela 1 - Adesão dos diferentes segmentos da UAS na Autoavaliação Institucional em 2022. 
+Segmentos 
+2022-1 
+2022-2 
+Total 
+Participantes 
+% 
+Total 
+Participantes 
+% 
+Diretor 
+01 
+01 
+100 
+- 
+- 
+- 
+Coordenadores (as) de graduação 
+03 
+03 
+100 
+- 
+- 
+- 
+Professores 
+29 
+22 
+75,86 
+29 
+24 
+82,76 
+Estudantes de graduação 
+520 
+202 
+38,84 
+398 
+128 
+32,16 
+     Administração 
+213 
+96 
+45,07 
+160 
+74 
+46,25 
+     Psicologia 
+198 
+70 
+35,35 
+171 
+36 
+21,08 
+     Matemática 
+109 
+36 
+33,03 
+67 
+18 
+28,87 
+Técnicos-administrativos 
+18 
+18 
+100 
+- 
+- 
+- 
+TOTAL DA UNIDADE 
+462 
+246 
+53,24 
+427 
+177 
+41,45 
+Fonte: SIAI/AGETIC. 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 10
+08/03/2023
+N° 8001
+Pg. 134
+
+===== PAGINA 11 =====
+10 
+ 
+2.2 
+Percepção da comunidade universitária em relação ao Processo de autoavaliação 
+Institucional 
+ 
+A seguir são apresentados os resultados da avaliação acerca do processo de avaliação. 
+ 
+Tabela 2 - Avaliação do processo de autoavaliação pelos Estudantes. 
+Item Média 5 (%) 4 (%) 3 (%) 2(%) 1 (%) NA/NQR/NSR 
+Q1 
+4,53 
+68,32 21,78 6,93 0,99 1,98 
+0,00 
+Q2 
+4,18 
+43,56 12,87 9,90 1,98 5,45 
+26,24 
+Q3 
+4,56 
+65,84 22,28 6,44 2,48 0,00 
+2,97 
+ Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei 
+responder; 
+Q1 - Os meios de comunicação usados incentivaram minha 
+participação na autoavaliação. 
+Q2 - Foram divulgados os resultados e as melhorias referentes às 
+autoavaliações anteriores no meu Câmpus e/ou Faculdade e/ou 
+Instituto e/ou Escola. 
+Q3 - As questões foram facilmente compreendidas. 
+ 
+ O processo de Autoavaliação foi considerado pelos estudantes como satisfatório pois 90% 
+dos estudantes de graduação do CPAR responderam que os meios de comunicação foram muito 
+bons ou bons para incentivar a participação dos mesmo no processo, 7% opinaram que foram 
+satisfatórios e 1% acharam que não foi satisfatório e 2% não soube ou não quis opinar. 
+Em relação a divulgação dos resultados e as melhorias realizadas ao processo de 
+Autoavaliação anteriores no CPAR, 56% consideraram que foi muito bom ou bom, 10% 
+consideraram satisfatório e 7% dos estudantes opinaram que não concordam, sendo que 26% não 
+quis opinar. 
+Quando perguntado sobre a compreensão das questões a grande maioria 88% dos alunos 
+avaliaram como muito fácil e fácil de ser compreendido, 6% opinaram compreender e somente 3% 
+responderam não compreender, sendo que 3% não quis opinar ou não responder. 
+Pelo resultado das respostas verificamos que os alunos compreendem e estão satisfeitos 
+com a forma que o processo é realizado, porém precisamos atentar para 26% deles que não 
+quiseram ou souberam responder sobre as melhorias. Podemos assim pensar em algo para 
+melhorar a forma de divulgação das melhorias. 
+ 
+Tabela 3 - Avaliação do processo de autoavaliação pelos servidores. 
+Item Média 5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/N
+Q1 
+4,33 
+33,33 
+66,67 
+0,00 
+0,00 
+0,00 
+0,00 
+Q2 
+1,33 
+0,00 
+0,00 
+0,00 
+33,33 66,67 
+0,00 
+Q3 
+3,00 
+0,00 
+66,67 
+0,00 
+0,00 
+33,33 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 11
+08/03/2023
+N° 8001
+Pg. 135
+
+===== PAGINA 12 =====
+11 
+ 
+NA – não se aplica, NQR – não quero responder – NSR – não sei 
+responder; 
+Q1 - Os meios de comunicação usados incentivaram minha 
+participação na autoavaliação. 
+Q2 - Foram divulgados os resultados e as melhorias referentes às 
+autoavaliações anteriores no meu Câmpus e/ou Faculdade e/ou 
+Instituto e/ou Escola. 
+Q3 - As questões foram facilmente compreendidas. 
+Escala: 5 Concordo totalmente a 1- discordo totalmente; NA - Não 
+Se Aplica; NQR – Não Quero Responder; NSR - Não sei responder. 
+ 
+O processo de Autoavaliação institucional foi bem avaliado pelos servidores do CPAR, no que 
+se refere aos meios de comunicação usados para incentivar a participação onde 100% como muito 
+bom e bom, sendo que a média ficou em 4,33%, porém temos uma fragilidade no que se refere a 
+forma de divulgação dos resultados e as melhorias referente aos processos anteriores, aqui a média 
+ficou em 1,33%, sendo que 67% afirmaram discordar totalmente com o processo e 33% discordar 
+parcialmente. No que se refere a compreensão das questões a média ficou em 3% sendo uma 
+oportunidade de melhoria, analisando que 66% responderam concordar parcialmente e 33% 
+discorda parcialmente. 
+Verificamos que é necessária uma melhoria no processo de divulgação das melhorias e uma 
+necessidade de rever as questões no que tange a compreensão. 
+ 
+3. 
+UNIDADE SETORIAL 
+ 
+3.1 
+Dados gerais 
+ 
+Em 2022, o CPAR ofereceu três cursos presenciais, sendo todos cursos de graduação. Os 
+cursos oferecidos no CPAR são: Administração bacharelado, matemática licenciatura e Psicologia 
+bacharelado. As informações gerais e histórico do curso podem ser acessadas no quadro 1. 
+ 
+Quadro 1- Informações sobre a UAS e seus cursos. 
+Curso 
+Link de acesso: 
+CPAR 
+https://cpar.ufms.br/ 
+Administração 
+https://cpar.ufms.br/graduacao/administracao/ 
+Matemática 
+https://cpar.ufms.br/graduacao/matematica-licenciatura/ 
+Psicologia 
+https://cpar.ufms.br/graduacao/psicologia-2/ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 12
+08/03/2023
+N° 8001
+Pg. 136
+
+===== PAGINA 13 =====
+12 
+ 
+Tabela 4 - Auxílios recebidos por estudantes da UAS (graduação) em 2022. 
+Tipo de auxílio 
+Curso 
+ADM 
+Curso 
+MAT 
+Curso 
+PSICO 
+Total 
+Auxílio permanência 
+12 
+34 
+10 
+56 
+Auxílio emergencial 
+- 
+- 
+01 
+01 
+Auxílio moradia 
+03 
+02 
+24 
+29 
+Auxílio alimentação 
+07 
+09 
+25 
+41 
+Auxilio creche 
+02 
+01 
+- 
+03 
+Auxilio para apoiar PCD 
+- 
+- 
+03 
+03 
+Bolsa de iniciação científica 
+(interno) 
+01 
+01 
+03 
+05 
+Bolsa 
+de 
+iniciação 
+em 
+desenvolvimento tecnológico e 
+inovação (interno) 
+05 
+- 
+- 
+05 
+Bolsa de extensão 
+- 
+- 
+05 
+05 
+Bolsa de monitoria 
+03 
+- 
+03 
+06 
+Bolsa de ensino 
+01 
+02 
+02 
+05 
+Bolsa monitoria de ensino 
+03 
+- 
+03 
+06 
+Bolsa PIBID 
+- 
+15 
+- 
+15 
+Bolsa PIBIC/PIBITI 
+01 
+- 
+02 
+03 
+Bolsa pró-estagio 
+01 
+- 
+- 
+01 
+Bolsa residência pedagógica 
+- 
+23 
+- 
+23 
+                                Fonte: SISGBA/UFMS. (BOLSAS.UFMS.BR) 
+ 
+3.2 
+Planejamento do desenvolvimento da UAS 
+ 
+A seguir são apresentadas ações planejadas (2022-2023), em consonância com o Plano de 
+Desenvolvimento Institucional 2020-2024 (PDI), o Plano de Desenvolvimento da Unidade 2020-2024 
+(PDU) e os Relatórios de Autoavaliação anteriores.  
+ Principais ações planejadas para o desenvolvimento da UAS e seus cursos no triênio 2022-
+2023 e situação de seu andamento: 
+1)      Implantação do curso de MV: concluída 
+2)      Construção do Bloco dos laboratórios do curso de MV: obra em construção – até 2024 
+3)      Implantação do Mestrado em Empreendedorismo e Inovação, multicaules: em 
+avaliação até o fim de 2023. 
+ 
+3.2.1 
+Percepção da comunidade universitária  
+ 
+3.2.1.1 Avaliação das Políticas de desenvolvimento institucional  
+ 
+A seguir são apresentados os resultados da avaliação acerca das políticas de 
+desenvolvimento institucional. 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 13
+08/03/2023
+N° 8001
+Pg. 137
+
+===== PAGINA 14 =====
+13 
+ 
+ 
+Tabela 5 - Avaliação das políticas de desenvolvimento institucional pelos Estudantes. 
+Item Média 5 (%) 4 (%) 3 (%) 2(%) 1 (%) NA/NQR/NSR 
+Q1 
+4,44 
+59,76 18,7 10,57 2,85 0,81 
+7,32 
+Q2 
+4,40 
+52,44 23,17 10,57 3,25 0,00 
+10,16 
+Q3 
+4,47 
+60,16 20,33 10,57 2,85 0,00 
+6,10 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Há articulação entre missão, visão e valores da UFMS e as políticas de ensino, 
+pesquisa e extensão, além de empreendedorismo, inovação e sustentabilidade 
+(metodologias, avaliação, ferramentas). 
+Q2 - Existem programas e ações vinculadas aos 17 Objetivos do Desenvolvimento 
+Sustentável (ODS), como, por exemplo, campanhas de saúde e bem-estar, de 
+redução no consumo de água e energia, e de sustentabilidade. 
+Q3 - Existem ações afirmativas de defesa e promoção dos direitos humanos e da 
+igualdade étnico-racial. 
+ 
+Com base nos dados oferecidos pela tabela, podemos observar que de modo geral todos os 
+itens foram bem avaliados, uma vez que obtiveram médias superiores a 4,4. Participaram dessa 
+avaliação 246 discentes dos cursos de graduação.  
+ 
+ 
+ Tabela 6 - Avaliação das políticas de desenvolvimento institucional pelos servidores. 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSR 
+Q1 
+3,00 
+0,00 
+33,33 
+33,33 
+33,33 
+0,00 
+0,00 
+Q2 
+3,33 
+0,00 
+66,67 
+0,00 
+33,33 
+0,00 
+0,00 
+Q3 
+3,00 
+0,00 
+33,33 
+33,33 
+33,33 
+0,00 
+0,00 
+Q4 
+3,67 
+0,00 
+66,67 
+33,33 
+0,00 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Há articulação entre missão, visão e valores da UFMS e as políticas de ensino, 
+pesquisa e extensão, além de empreendedorismo, inovação e sustentabilidade 
+(metodologias, avaliação, ferramentas). 
+Q2 - Existem programas e ações vinculadas aos 17 Objetivos do Desenvolvimento 
+Sustentável (ODS), como, por exemplo, campanhas de saúde e bem-estar, de 
+redução no consumo de água e energia, e de sustentabilidade. 
+Q3 - Existem ações afirmativas de defesa e promoção dos direitos humanos e da 
+igualdade étnico-racial. 
+Q4 - Existem ações para incentivo da produção artística, cultural e esportiva. 
+ 
+A avalição das políticas de desenvolvimento institucional pelos servidores se mostra como 
+uma grande oportunidade de melhoria no que se refere a bloco todo de questões pois a média 
+variou de 3,00 a 3,67. Destacamos que tivemos dois pontos forte o primeiro foi em relação aos 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 14
+08/03/2023
+N° 8001
+Pg. 138
+
+===== PAGINA 15 =====
+14 
+ 
+programas vinculados a ODS e segundo as ações de incentivo da produção artística, cultural e 
+esportiva. 
+No que se refere a articulação entre visão, missão e valores; e as políticas de ensino, 
+pesquisa, extensão; além de empreendedorismo, inovação e sustentabilidade, ficou claro que os 
+servidores acreditam que possa melhorar a forma como a universidade vem trabalhando estes 
+quesitos, pois, 33% concordam parcialmente, 33% concordam e 33% discordam parcialmente. 
+Em relação aos programas vinculados ao ODS 67% dos servidores concordam que existam 
+programas vinculados e 33% discordam parcialmente. 
+No que se refere as ações afirmativas de defesa e promoção dos direitos humanos e da 
+igualdade étnico-racial, 33% concorda parcialmente, 33% concorda e 33% discorda parcialmente, 
+portanto temos a mesma situação do primeiro questionamento. 
+Como mencionado a cima o ponto forte foi que 67% dos servidores concordam que existem 
+ações para incentivo da produção artística, cultural e esportiva, e 33% concordam.  
+ 
+3.2.1.2 Avaliação das Políticas de capacitação e qualificação de servidores 
+ 
+A seguir são apresentados os resultados da avaliação acerca das políticas de capacitação e 
+qualificação dos professores. 
+ 
+Tabela 7 - Avaliação das políticas de capacitação e qualificação de servidores pelos professores, 
+coordenadores de curso de graduação e diretor. 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSR 
+Q1 
+4,36 
+53,85 
+26,92 
+11,54 
+3,85 
+0,00 
+3,85 
+Q2 
+4,46 
+57,69 
+26,92 
+3,85 
+0,00 
+3,85 
+7,69 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Existe incentivo para participação em cursos de capacitação e 
+desenvolvimento pessoal e profissional, remunerada ou não. 
+Q2 - Existe incentivo para qualificação acadêmica em cursos de graduação e de 
+pós-graduação (especialização, mestrado, doutorado e/ou pós-doutorado). 
+ 
+Os professores, coordenadores e o diretor do Câmpus que existe incentivo tanto para 
+participação de cursos de desenvolvimento pessoal e profissional como a qualificação acadêmica. 
+Podemos considerar um porto forte pois mais de 80% dos servidores concordaram totalmente ou 
+parcialmente com esse eixo da avaliação dentre esses, 12% concordam, 4% discordam parcialmente 
+e 4% não souberam ou não quiseram opinar sobre a existência de incentivo para a participação em 
+curso de capacitação e desenvolvimento pessoal e profissional remunerado ou não. 
+Com relação ao incentivo acadêmico de especialização, mestrado, doutorado e/ou pós-
+doutorado somente 4% concorda, 4% discorda totalmente e 8% não quis ou não soube opinar. 
+Podermos concluir que os servidores estão satisfeitos com a política de qualificação. 
+ 
+A seguir são apresentados os resultados da avaliação acerca das políticas de capacitação e 
+qualificação de técnicos-administrativos. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 15
+08/03/2023
+N° 8001
+Pg. 139
+
+===== PAGINA 16 =====
+15 
+ 
+ 
+Tabela 8 - Avaliação das políticas de capacitação e qualificação de servidores pelos técnicos- 
+administrativos. 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSR 
+Q1 
+4,06 
+44,44 
+22,22 
+27,78 
+5,56 
+0,00 
+0,00 
+Q2 
+4,17 
+50,00 
+16,67 
+33,33 
+0,00 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Existe incentivo para participação em cursos de capacitação e desenvolvimento pessoal e 
+profissional, remunerada ou não. 
+Q2 - Existe incentivo para qualificação acadêmica em cursos de graduação e de pós-graduação 
+(especialização, mestrado, doutorado e/ou pós-doutorado). 
+ 
+Os servidores técnico-administrativo concordam com as políticas de capacitação, sendo que 
+67% concordam totalmente e parcialmente, 28% concordam e 6% discordam que existe incentivo 
+para participação em cursos de capacitação e desenvolvimento pessoal e profissional, remunerada 
+ou não. Sendo que para o incentivo a qualificação acadêmica a concordância é ainda maior pois não 
+teve nenhum servido que discordou parcialmente ou totalmente desta questão, totalizando 67% 
+com totalmente e parcialmente concordam e 33% concordam. 
+Portanto podemos verificar que temos um ponto forte com relação as políticas de 
+capacitação e qualificação de servidores pelos técnicos administrativos. 
+ 
+3.2.1.3 Avaliação do Desempenho do servidor 
+ 
+A seguir são apresentados os resultados da avaliação acerca da autoavaliação realizada pelos 
+técnico-administrativos e diretores em relação ao seu desempenho. 
+ 
+Tabela 9 - Autoavaliação Professores, coordenadores de graduação e diretor 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSR 
+Q1 
+4,68 
+72,73 
+22,73 
+4,55 
+0,00 
+0,00 
+0,00 
+Q2 
+4,86 
+86,36 
+13,64 
+0,00 
+0,00 
+0,00 
+0,00 
+Q3 
+4,59 
+59,09 
+40,91 
+0,00 
+0,00 
+0,00 
+0,00 
+Q4 
+4,86 
+86,36 
+13,64 
+0,00 
+0,00 
+0,00 
+0,00 
+Q5 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q6 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q7 
+4,68 
+72,73 
+22,73 
+4,55 
+0,00 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Busco atualização e participo de atividades (eventos, cursos e demais 
+capacitações), relacionadas a minha área, na UFMS ou externamente. 
+Q2 - Acesso com frequência adequada meu e-mail institucional, os canais oficiais 
+de comunicação da UFMS para obter informações sobre a UFMS. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 16
+08/03/2023
+N° 8001
+Pg. 140
+
+===== PAGINA 17 =====
+16 
+ 
+Q3 - Tenho conhecimento dos documentos da UFMS e do curso, relacionados a 
+seu funcionamento, como, por exemplo: Plano de Desenvolvimento Institucional 
+da UFMS (PDI), integrado ao Projeto Pedagógico Institucional (PPI), Plano de 
+Desenvolvimento da Unidade (PDU), Regulamentos e Projeto Pedagógico do 
+Curso. 
+Q4 - Contribuo para o desenvolvimento da UFMS. 
+Q5 - Tenho postura ética (respeito à coletividade, observância às normas internas 
+e externas, relacionamento com os colegas e estudantes nas aulas/atividades e 
+no serviço, quando existir). 
+Q6 - Tenho atendido e orientado os estudantes, fortalecendo o desenvolvimento 
+profissional e pessoal. 
+Q7 - Tenho conhecimento da atuação e da participação da Comunidade 
+Universitária em órgãos colegiados na UFMS. 
+ 
+Na avaliação do desempenho do servido em relação à autoavaliação a grande maioria 
+concorda totalmente com as questões apresentadas no eixo, vamos observar uma variação de 
+média de 4,59 a 5. Quando analisamos a questão sobre buscar atualizações e participar de 
+atividades, relacionadas a área, na UFMS ou externamente, 95% responderam concordar 
+totalmente ou parcialmente e 5% concordam.  
+Todos os servidores 100% afirmaram concordar totalmente ou parcialmente, quando o 
+assunto é acessar o e-mail e os canais de comunicação oficiais. 100% dizem ter conhecimento sobre 
+os documentos oficiais como PDI, PDU, PPI, regulamento e projetos pedagógicos do curso. 100% 
+dos servidores dizem contribuírem para o desenvolvimento da UFMS e terem postura ética. 95% 
+dizem ter conhecimento da atuação e da participação da Comunidade Universitária em órgãos 
+colegiados na UFMS. 
+ 
+Tabela 10 - Autoavaliação técnico-administrativos 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSR 
+Q1 
+4,78 
+83,33 
+11,11 
+5,56 
+0,00 
+0,00 
+0,00 
+Q2 
+4,94 
+94,44 
+5,56 
+0,00 
+0,00 
+0,00 
+0,00 
+Q3 
+4,44 
+50,00 
+44,44 
+5,56 
+0,00 
+0,00 
+0,00 
+Q4 
+4,83 
+83,33 
+16,67 
+0,00 
+0,00 
+0,00 
+0,00 
+Q5 
+4,94 
+94,44 
+5,56 
+0,00 
+0,00 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Busco atualização e participo de atividades (eventos, cursos e demais 
+capacitações), relacionadas a minha área, na UFMS ou externamente. 
+Q2 - Acesso com frequência adequada meu e-mail institucional, os canais oficiais 
+de comunicação da UFMS para obter informações sobre a UFMS. 
+Q3 - Tenho conhecimento dos documentos da UFMS e do curso, relacionados a 
+seu funcionamento, como, por exemplo: Plano de Desenvolvimento Institucional 
+da UFMS (PDI), integrado ao Projeto Pedagógico Institucional (PPI), Plano de 
+Desenvolvimento da Unidade (PDU), Regulamentos e Projeto Pedagógico do 
+Curso. 
+Q4 - Contribuo para o desenvolvimento da UFMS. 
+Q5 - Tenho postura ética (respeito à coletividade, observância às normas internas 
+e externas, relacionamento com os colegas e estudantes nas aulas/atividades e 
+no serviço, quando existir). 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 17
+08/03/2023
+N° 8001
+Pg. 141
+
+===== PAGINA 18 =====
+17 
+ 
+Podemos observar que o resultado para servidores técnico-administrativo é semelhante dos 
+servidores docente, coordenadores e diretor. A média ficou entre 4,44 a 4,94. Mostrando ser um 
+ponto forte. Somente para a questão em relação a buscar atualização e participação de atividade, 
+relacionada a área do servidor, na UFMS ou externamente, vamos encontrar uma pequena parcela 
+de 6% que concorda e 6% dos que responderam ter conhecimento dos documentos da UFMS e do 
+curso, relacionados a seu funcionamento, como, por exemplo: Plano de Desenvolvimento 
+Institucional da UFMS (PDI), integrado ao Projeto Pedagógico Institucional (PPI), Plano de 
+Desenvolvimento da Unidade (PDU), Regulamentos e Projeto Pedagógico do Curso, que concordam. 
+Os demais servidores responderam sempre concordam totalmente ou parcialmente. 
+ 
+3.2.1.4 Avaliação das Políticas de Ensino, Internacionalização, Pesquisa, Inovação 
+Tecnológica e Extensão 
+ 
+A seguir são apresentados os resultados da avaliação acerca das políticas de ensino. 
+ 
+Tabela 11 - Avaliação das políticas de ensino pelos professores, coordenadores de curso de 
+graduação e diretor. 
+Item Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSR 
+Q1 
+4,33 
+33,33 
+66,67 
+0,00 
+0,00 
+0,00 
+0,00 
+Q2 
+3,33 
+0,00 
+33,33 
+66,67 
+0,00 
+0,00 
+0,00 
+Q3 
+4,00 
+33,33 
+33,33 
+33,33 
+0,00 
+0,00 
+0,00 
+Q4 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q5 
+4,33 
+33,33 
+66,67 
+0,00 
+0,00 
+0,00 
+0,00 
+Q6 
+4,00 
+0,00 
+66,67 
+0,00 
+0,00 
+0,00 
+33,33 
+Q7 
+3,00 
+0,00 
+33,33 
+0,00 
+33,33 
+0,00 
+33,33 
+Q8 
+4,00 
+33,33 
+33,33 
+33,33 
+0,00 
+0,00 
+0,00 
+Q9 
+4,00 
+0,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q10 
+4,00 
+33,33 
+33,33 
+33,33 
+0,00 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei 
+responder; 
+Q1 - As disciplinas/atividades oferecidas pelos cursos foram 
+adequadas aos objetivos de formação acadêmica-profissional. 
+Q2 - As disciplinas/atividades propiciam experiências inovadoras 
+de aprendizagem, como trabalho em equipe e o desenvolvimento 
+de competências reflexivas e críticas. 
+Q3 - As disciplinas contribuíram para o desenvolvimento da 
+capacidade de pensar criticamente e na proposição de soluções 
+para problemas. 
+Q4 - Existe acesso à Biblioteca física e/ou virtual, Laboratórios, 
+Ambiente Virtual de Aprendizagem (AVA) e demais ferramentas de 
+TICs para o desenvolvimento das aulas/atividades. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 18
+08/03/2023
+N° 8001
+Pg. 142
+
+===== PAGINA 19 =====
+18 
+ 
+Q5 - Os programas e editais das Ações e Projetos de Ensino, de 
+Pesquisa 
+e 
+de 
+Extensão 
+(voluntária 
+e/ou 
+remunerada) 
+contribuíram com a formação dos estudantes. 
+Q6 - Houve melhorias na infraestrutura (construções, reformas, 
+aquisições, 
+manutenção 
+de 
+equipamentos) 
+para 
+o 
+desenvolvimento adequado das aulas/ atividades. 
+Q7 - Houve articulação de ações da pós-graduação com a 
+graduação (grupos de estudo/pesquisa, iniciação científica, 
+atuação docente), quando houver pós-graduação. 
+Q8 - Foram oferecidas oportunidades de internacionalização e 
+mobilidade acadêmica para realizar intercâmbios, estágios e/ou 
+disciplinas dentro ou fora do País. 
+Q9 - Existe apoio à publicação científica e/ou participação de 
+eventos. 
+Q10 - Existe oportunidade para participação em atividades 
+culturais e esportivas. 
+ 
+Foram considerados pontos fortes (Q1, Q2, Q3, Q4, Q5, Q6, Q8, Q9, Q10) indicando que as 
+disciplinas, os programas de extensão, programas de pesquisa o ambiente e o acesso a ambientes 
+físicos (ie. Bibliotecas) e ambientes virtuais como adequados e positivos para o desenvolvimento 
+acadêmico dos estudantes. Q7 foi considerado como uma oportunidade de melhora, demonstrando 
+que deve haver melhorias entre a articulação das pós-graduação com a graduação. 
+ 
+Tabela 12 - Avaliação das políticas de ensino pelos técnico-administrativos. 
+ 
+Item Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSR 
+Q1 
+4,78 
+77,78 
+22,22 
+0,00 
+0,00 
+0,00 
+0,00 
+Q2 
+4,83 
+83,33 
+16,67 
+0,00 
+0,00 
+0,00 
+0,00 
+Q3 
+4,67 
+72,22 
+22,22 
+5,56 
+0,00 
+0,00 
+0,00 
+Q4 
+4,46 
+44,44 
+16,67 
+11,11 
+0,00 
+0,00 
+27,78 
+Q5 
+4,56 
+66,67 
+22,22 
+11,11 
+0,00 
+0,00 
+0,00 
+Q6 
+4,61 
+72,22 
+16,67 
+11,11 
+0,00 
+0,00 
+0,00 
+Q7 
+4,61 
+66,67 
+27,78 
+5,56 
+0,00 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei 
+responder; 
+Q1 - Existe acesso à Biblioteca física e/ou virtual, Laboratórios, 
+Ambiente Virtual de Aprendizagem (AVA) e demais ferramentas de 
+TICs para o desenvolvimento das aulas/atividades. 
+Q2 - Os programas e editais das Ações e Projetos de Ensino, de 
+Pesquisa 
+e 
+de 
+Extensão 
+(voluntária 
+e/ou 
+remunerada) 
+contribuíram com a formação dos estudantes. 
+Q3 - Houve melhorias na infraestrutura (construções, reformas, 
+aquisições, 
+manutenção 
+de 
+equipamentos) 
+para 
+o 
+desenvolvimento adequado das aulas/ atividades. 
+Q4 - Houve articulação de ações da pós-graduação com a 
+graduação (grupos de estudo/pesquisa, iniciação científica, 
+atuação docente), quando houver pós-graduação. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 19
+08/03/2023
+N° 8001
+Pg. 143
+
+===== PAGINA 20 =====
+19 
+ 
+Q5 - Foram oferecidas oportunidades de internacionalização e 
+mobilidade acadêmica para realizar intercâmbios, estágios e/ou 
+disciplinas dentro ou fora do País. 
+Q6 - Existe apoio à publicação científica e/ou participação de 
+eventos. 
+Q7 - Existe oportunidade para participação em atividades culturais 
+e esportivas. 
+ 
+O quadro técnico administrativo avaliou as questões de Q1 a Q7 como pontos fortes.  
+ 
+3.3.1.5 Avaliação das Políticas de Atendimento aos Estudantes e Egressos 
+ 
+A seguir são apresentados os resultados da avaliação acerca da política de atendimento aos 
+estudantes. 
+ 
+Tabela 13 - Avaliação da política de acompanhamento de egressos pelo diretor e pelos 
+coordenadores de curso de graduação e pós-graduação 
+Item Média 5 (%) 4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSR 
+Q1 
+5,00 
+100,
+0,00 
+0,00 
+0,00 
+0,00 
+5,00 
+Q2 
+5,00 
+100,
+0,00 
+0,00 
+0,00 
+0,00 
+5,00 
+Q3 
+2,67 
+0,00 33,33
+33,33 
+33,33 
+33,33 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei 
+responder; 
+Q1 - Existe oportunidade de participação em programas de 
+assistência estudantil como, por exemplo: auxílio-alimentação, 
+auxílio-moradia, 
+auxílio-permanência 
+e 
+auxílio-creche, 
+empréstimo de equipamentos de tecnologia, chip de dados. 
+Q2 - Foram disponibilizadas ferramentas de acessibilidade aos 
+estudantes, como por exemplo, adaptação de espaços físicos e de 
+equipamentos às diferentes deficiências, apoiadores pedagógicos 
+e tecnologias assistivas. 
+Q3 - Existe acompanhamento de egressos. 
+ 
+ 
+Q1 e Q2 foram considerados pontos fortes, contudo o Q3 é um ponto frágil. Isto é, o 
+acompanhamento dos egressos foi considerado um ponto frágil.  
+ 
+Tabela 4 - Avaliação da política de atendimento aos estudantes pelos professores 
+Item Média 5 (%) 4 (%) 3 (%) 2(%) 1 (%) NA/NQR/NSR 
+Q1 
+4,48 
+68,1
+9,09 13,6
+4,55 0,00 
+4,55 
+Q2 
+4,78 
+72,7
+0,00 9,09 0,00 0,00 
+18,18 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei 
+responder; 
+Q1 - Existe oportunidade de participação em programas de 
+assistência estudantil como, por exemplo: auxílio-alimentação, 
+auxílio-moradia, 
+auxílio-permanência 
+e 
+auxílio-creche, 
+empréstimo de equipamentos de tecnologia, chip de dados. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 20
+08/03/2023
+N° 8001
+Pg. 144
+
+===== PAGINA 21 =====
+20 
+ 
+Q2 - Foram disponibilizadas ferramentas de acessibilidade aos 
+estudantes, como por exemplo, adaptação de espaços físicos e de 
+equipamentos às diferentes deficiências, apoiadores pedagógicos 
+e tecnologias assistivas. 
+ 
+Mais da metade dos professores (Q1 – 68,18% nota 5; Q2 – 72,73% nota 5) consideraram 
+pontos fortes as políticas de programas de assistência estudantil e de acessibilidade aos 
+estudantes.  
+ 
+Tabela 15 - Avaliação da política de atendimento aos estudantes pelos técnico-administrativos. 
+Item Média 
+5 (%) 
+4 (%) 
+3 
+2(%) 1 (%) 
+NA/NQ
+Q1 
+4,72 
+77,78 
+16,67 
+5,56 0,00 
+0,00 
+0,00 
+Q2 
+4,35 
+55,56 
+16,67 
+22,2
+0,00 
+0,00 
+5,56 
+Q3 
+4,18 
+44,44 
+22,22 
+27,7
+0,00 
+0,00 
+5,56 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei 
+responder; 
+Q1 - Existe oportunidade de participação em programas de 
+assistência estudantil como, por exemplo: auxílio-alimentação, 
+auxílio-moradia, 
+auxílio-permanência 
+e 
+auxílio-creche, 
+empréstimo de equipamentos de tecnologia, chip de dados. 
+Q2 - Foram disponibilizadas ferramentas de acessibilidade aos 
+estudantes, como por exemplo, adaptação de espaços físicos e de 
+equipamentos às diferentes deficiências, apoiadores pedagógicos 
+e tecnologias assistivas. 
+Q3 - Existe acompanhamento de egressos. 
+ 
+Mais da metade dos técnicos (Q1 – 68,18% nota 5; Q2 – 72,73% nota 5) avaliaram como 
+pontos fortes as políticas de atendimento aos estudantes.  
+ 
+3.3.1.6 Avaliação da Comunicação da UFMS com a comunidade 
+ 
+A seguir são apresentados os resultados da avaliação acerca da comunicação da UFMS com 
+a comunidade. 
+ 
+Tabela 16 - Avaliação da comunicação da UFMS com a comunidade pelos servidores da Unidade 
+Item Média 5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSR 
+Q1 
+4,33 
+33,33 
+66,67 
+0,00 
+0,00 
+0,00 
+0,00 
+Q2 
+4,00 
+0,00 
+66,67 
+0,00 
+0,00 
+0,00 
+33,33 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei 
+responder; 
+Q1 - Foram divulgados, pelos diversos canais de comunicação, 
+ações, serviços e demais iniciativas realizadas pela UFMS. 
+Q2 - A Ouvidoria da UFMS contribui para a melhoria da qualidade 
+institucional. 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 21
+08/03/2023
+N° 8001
+Pg. 145
+
+===== PAGINA 22 =====
+21 
+ 
+A maior parte da comunidade avaliou como pontos fortes a comunicação da UFMS com os 
+servidores. 
+ 
+3.3.1.7  Infraestrutura 
+Tabela 57 - Avaliação da infraestrutura física pela comunidade da Unidade. 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) NA/
+Salas de aula 
+4,43 
+60,49 
+24,39 
+10,73 
+2,93 
+0,49 
+0,98 
+Salas de Professores 
+4,71 
+57,56 
+10,24 
+4,88 
+0,49 
+0,00 
+26,8
+Salas administrativas 
+4,63 
+54,63 
+16,10 
+5,37 
+0,49 
+0,00 
+23,4
+Auditórios 
+4,46 
+60,98 
+21,46 
+8,29 
+2,44 
+1,46 
+5,37 
+Instalações sanitárias 
+4,39 
+60,00 
+22,93 
+12,20 
+3,90 
+0,49 
+0,49 
+Laboratórios de Informática 
+4,65 
+65,37 
+17,56 
+6,34 
+0,49 
+0,00 
+10,2
+Acesso à internet no Câmpus 
+4,05 
+50,73 
+19,02 
+17,56 
+7,32 
+4,39 
+0,98 
+Ambiente Virtual de Aprendizagem (AVA/UFMS) 
+4,56 
+67,80 
+22,44 
+7,32 
+0,98 
+0,98 
+0,49 
+Recursos de comunicação (e-mail) 
+4,66 
+74,63 
+15,12 
+6,83 
+0,98 
+0,49 
+1,95 
+Laboratórios, setores e ambientes para atividades práticas 
+4,43 
+53,66 
+20,98 
+8,29 
+0,49 
+13,1
+Espaços de convivência 
+4,39 
+54,63 
+27,32 
+9,27 
+3,41 
+0,49 
+4,88 
+Espaços esportivos 
+2,77 
+20,49 
+6,83 
+12,20 
+10,73 
+27,3
+22,4
+Espaços de alimentação (copas, RUs, cantinas) 
+3,60 
+34,63 
+17,07 
+20,00 
+10,24 
+10,2
+7,80 
+Biblioteca 
+4,72 
+79,51 
+14,15 
+3,90 
+1,95 
+0,00 
+0,49 
+Acervo físico e/ou virtual 
+4,50 
+65,37 
+17,56 
+9,76 
+2,93 
+0,49 
+3,90 
+Segurança 
+4,52 
+68,78 
+19,51 
+4,88 
+3,90 
+1,46 
+1,46 
+Iluminação 
+4,21 
+55,12 
+20,98 
+14,15 
+6,34 
+2,44 
+0,98 
+Acessibilidade nas edificações 
+4,47 
+61,46 
+17,56 
+10,73 
+2,93 
+0,49 
+6,83 
+Limpeza 
+4,74 
+78,05 
+17,07 
+3,90 
+0,49 
+0,00 
+0,49 
+Parada de ônibus e carona amiga 
+3,63 
+31,22 
+15,12 
+12,20 
+6,83 
+11,2
+23,4
+Estacionamento 
+4,37 
+58,54 
+19,51 
+15,12 
+2,44 
+0,98 
+3,41 
+Bicicletário 
+4,41 
+51,22 
+17,56 
+9,76 
+2,44 
+0,98 
+18,0
+Condição das vias internas 
+4,47 
+61,46 
+18,05 
+10,73 
+1,95 
+0,98 
+6,83 
+Transporte 
+3,40 
+25,85 
+9,27 
+5,37 
+5,37 
+15,6
+38,5
+Telefonia 
+4,06 
+37,07 
+14,15 
+6,34 
+4,39 
+5,85 
+32,2
+SISCAD - Sistema de Controle Acadêmico e Docente 
+4,63 
+73,66 
+15,61 
+7,80 
+1,95 
+0,00 
+0,98 
+SIGPOS - Sistema de Gestão da Pós-Graduação 
+4,66 
+39,02 
+8,78 
+2,93 
+0,98 
+0,00 
+48,2
+Atendimento da Secretaria Acadêmica na unidade 
+4,60 
+65,85 
+13,17 
+10,73 
+0,49 
+0,00 
+9,76 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 22
+08/03/2023
+N° 8001
+Pg. 146
+
+===== PAGINA 23 =====
+22 
+ 
+ 
+No que diz respeito a infraestrutura física da unidade, de modo geral foi bem avaliada, com 
+exceção de quatro quesitos, os que tangem a: espaços esportivos (2,66); Espaços de alimentação 
+(copas, RUs, cantinas) (3,56); Parada de ônibus e carona amiga (3,46); e Transporte (3,29). Com 
+relação aos espações esportivos o Câmpus não dispõe de locais para essas práticas nem tão pouco 
+de Restaurante Universitário (RU), embora possua cantina e a Copa Universitária. Sobre as questões 
+relacionadas a transporte a própria cidade de Paranaíba não possui transporte coletivo e existe um 
+único ponto de carona amiga, porém, muitos dos acadêmicos vêm para as aulas a pé ou de bicicleta. 
+ 
+ 
+3.3.1.8 Avaliação da Imagem geral da UFMS e seu ambiente 
+ 
+A seguir são apresentados os resultados da avaliação acerca da imagem geral da UFMS e seu 
+ambiente. 
+ 
+Tabela 18 - Avaliação da imagem geral da UFMS e seu ambiente pelos Estudantes 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NS
+Q1 
+4,77 
+82,67 
+12,87 
+3,47 
+0,50 
+0,50 
+0,00 
+Q2 
+4,83 
+86,14 
+10,40 
+2,48 
+0,50 
+0,00 
+0,50 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Recomendo a UFMS como um bom lugar para se estudar. 
+Q2 - Considero que a UFMS possui prestígio junto à sociedade e contribui para o 
+desenvolvimento do Estado de Mato Grosso do Sul e do Brasil. 
+ 
+A maior parte dos estudantes avalia e recomenda a UFMS como um lugar bom para se 
+estudar e que possui prestígio junto a sociedade, contribuindo para o desenvolvimento do estado e 
+do Brasil.  
+ 
+ 
+ 
+Tabela 19 - Avaliação da imagem geral da UFMS e seu ambiente pelos Servidores 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSR 
+Q1 
+3,67 
+33,33 
+0,00 
+66,67 
+0,00 
+0,00 
+0,00 
+Q2 
+4,00 
+33,33 
+33,33 
+33,33 
+0,00 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Recomendo a UFMS como um bom lugar para se trabalhar. 
+Q2 - Considero que a UFMS possui prestígio junto à sociedade e contribui para o 
+desenvolvimento do Estado de Mato Grosso do Sul e do Brasil. 
+ 
+Em relação a considerar a UFMS como um bom local de trabalho temos uma oportunidade 
+de melhora, pois 66,7% não concordam e nem discordam com essa afirmação, mas todos 
+concordam que a UFMS tem prestigio com a sociedade. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 23
+08/03/2023
+N° 8001
+Pg. 147
+
+===== PAGINA 24 =====
+23 
+ 
+3.3.1.9 Questão aberta geral 
+ 
+Dentre os pontos positivos, os estudantes ressaltaram o fato da universidade possuir 
+profissionais de excelência, ser um local maravilhoso, ser uma excelente universidade e a melhor da 
+região.  
+Dentre os pontos negativos, temos a falta de locais para práticas esportivas, como quadra 
+poliesportiva, e de convivência social; melhoria na iluminação externa e ampliação do 
+estacionamento; problemas relacionados a internet, como lentidão e oscilação. Além disso, temos 
+as questões referentes a falta de transporte coletivo e do RU. 
+Por se tratar de um Câmpus pequeno muitas das questões abordadas anteriormente não são 
+sanadas com facilidade e necessitam de uma expansão da unidade para que essas problemáticas 
+sejam resolvidas. Já sobre as questões de transporte vemos que é uma realidade da cidade de forma 
+geral. 
+ 
+3.4 
+Gestão da Unidade e os processos de avaliação interna 
+ 
+3.4.1 
+Plano de ação da Unidade 
+ 
+Seguem as considerações da Direção após a análise do relatório enviado pela CSA. 
+ 
+Ações da UAS para sanar fragilidades detectadas na avaliação anterior, de acordo com a 
+Direção. 
+ 
+Quadro 2 - Ações propostas pela direção em 2021 para sanar as fragilidades apontadas e sua 
+situação atual. 
+Fragilidade 
+Foi proposta alguma 
+ação? Qual e para 
+quem? 
+Situação atual da ação: encaminhada, realizada, 
+em andamento etc. 
+Prazo para 
+cumprimento 
+Eixo – Política de ensino 
+ 
+(Q7) houve 
+articulação de ações 
+da pós-graduação 
+com a graduação 
+(grupos de 
+estudo/pesquisa, 
+iniciação científica, 
+atuação docente), 
+quando houver pós-
+graduação. 
+A Direção do CPAR 
+informou à 
+PROPP e PROGRAD, via 
+e-mail, em 
+25/10/2022. 
+Em andamento 
+ 
+ A Direção irá solicitar a PROPP à vinculação de 
+docentes nos programas de strictu sensu, com a 
+possibilidade de atuarem remotamente.  
+ 
+No CPAR, está em andamento a II turma do MBA 
+em Gestão Estratégias de Organizações e a III 
+turma está em processo de abertura das 
+inscrições. Em 03/03/23, a direção irá solicitar um 
+esforço das coordenações dos cursos de 
+Matemática, Psicologia e Medicina Veterinária a 
+realização de estudos sobre a viabilidade de 
+ĐƌiaçĆoàdeàŶovosàMBá’s.0ϯ/0ϯ 
+ 
+Mensalmente é divulgado no site do CPAR o ͞
+joƌŶalziŶho͟ àáCONTECEU,àƋueàteŵàoàpƌopósitoà
+de comunicar as ações realizadas na unidade, 
+2024 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 24
+08/03/2023
+N° 8001
+Pg. 148
+
+===== PAGINA 25 =====
+24 
+ 
+inclusive, envolvendo a articulação da graduação 
+e da Pós. 
+ 
+Será solicitado aos docentes que informem os 
+Grupos de Pesquisa e projetos ativos para 
+atualização no site do CPAR 
+ 
+Foi aprovado no COUN RESOLUÇÃO Nº 225-
+COUN/UFMS, DE 29 DE SETEMBRO DE 2022, 
+Mestrado em Empreendedorismo e Inovação, 
+nível profissional, com área de concentração 
+em Mercadologia - Gestão de Organizações 
+Sustentáveis, multicâmpus, nos Câmpus de 
+Aquidauana - CPAQ, Naviraí - CPNV e Paranaíba – 
+CPAR, que está em processo de avaliação na 
+CAPES; 
+Eixo – Política de atendimento aos estudantes 
+(Q3) existe 
+acompanhamento de 
+egressos. 
+A Direção do CPAR 
+informou à 
+PROAES, via e-mail, em 
+25/10/2022. 
+Em andamento  
+Na UFMS há uma política de acompanhamento 
+dos egressos (RESOLUÇÃO Nº 89-COUN/UFMS, DE 
+9 DE ABRIL DE 2021), que é operacionaliza pelo 
+site https://egressos.ufms.br/ 
+ 
+Além disso, o curso de Administração possui um 
+questionário disponível no site do CPAR 
+https://docs.google.com/forms/d/e/1FAIpQLSe56
+aGS9-
+0QxrmRI6u86uYFYStnNLSnzJ5B_eT_OT5v8gY10w/
+viewform para acompanhamento dos egressos. 
+ 
+A direção do CPAR irá solicitar um esforço 
+adicional das coordenações de curso do CPAR, a 
+implementação de uma ferramenta para 
+acompanhamento dos egressos. 
+2024 
+Infraestrutura 
+ 
+Espaço esportivo 
+É uma demanda antiga 
+da Unidade, que desde 
+2019 a direção solicito 
+apoio da bancada 
+Federal (OFÍCIO nº 
+102/2019 - 
+GAB/CPAR/UFMS, 
+OFÍCIO nº 109/2019 - 
+GAB/CPAR/UFMS e 
+OFÍCIO nº 16/2022 - 
+GAB/CPAR/UFMS). 
+A direção também fez a 
+solicitação à PROECE EM 
+05/08/2022 
+(23456.000620/2022-18) 
+Em andamento  
+ 
+Na reunião de Gestão, promovida pela Reitoria, 
+com todas as Pró-Reitores e Diretores, realizada 
+em 01/03/23, no complexo Multiuso Prof. Dercir 
+P. de Oliveira, houve uma promessa do Reitor e 
+uma um planejamento da Reitoria no sentido de 
+viabilizar uma quadra coberta paras as unidades 
+2024 
+Espaço de 
+alimentação (copa, 
+Rus, cantina) 
+E-mail enviado à SECAE, 
+solicito um estudo, para 
+subsidiar o pedido da 
+Direção à PROAES. 
+Em andamento  
+A SECAE realizará em 2023 um estudo de 
+viabilidade para identificar a demanda. 
+ 
+2024 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 25
+08/03/2023
+N° 8001
+Pg. 149
+
+===== PAGINA 26 =====
+25 
+ 
+A UEMS está iniciando a construção de um 
+Restaurante Universitário, no qual poderá ser 
+celebrado uma parceria. 
+ 
+A direção irá tentar juntos aos empresários do 
+setor de restaurantes a construção de uma 
+parceria no sentido de fornecer preços 
+subsidiados aos estudantes do CPAR. 
+Parada de ônibus e 
+carona amiga 
+Levar ao conselho para 
+pensar em campanha 
+ Encaminhada 
+ Em 2023, será instalado no CPAR um ponto de 
+ônibus em frente à guarita, conforme informação 
+na Reunião de Gestão no dia 01/03/23 
+ 
+2023 
+Transporte 
+Em 04/08/2022, foi 
+enviado um OFÍCIO nº 
+86/2022 -
+GAB/CPAR/UFMS – à 
+PREFEITURA MUNICIPAL 
+DE PARANAIBA 
+(23456.000453/2022-05) 
+em 11/05/2022, foi 
+enviado o OF 45/2022 à 
+CAMARA MUNICIPAL 
+9 
+https://cpar.ufms.br/aca
+demicos-reivindicam-
+transporte-publico/) 
+Encaminha  
+Será enviado um novo oficio à Prefeitura 
+Municipal e a Câmara Municipal, pedindo 
+providências. 
+2023 
+Fonte: Direção da UAS. 
+ 
+ 
+A seguir estão apresentadas as fragilidades ou oportunidades de melhorias apontadas na 
+autoavaliação institucional de 2022 e as ações propostas de acordo com a Coordenação de curso, 
+considerando: maior percentual em (sem contar as respostas NS/NSA) escores 1 + 2 = Fragilidade, 
+escore 3 = Oportunidade de melhoria e escores 4 + 5 = Bem avaliado. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 26
+08/03/2023
+N° 8001
+Pg. 150
+
+===== PAGINA 27 =====
+26 
+ 
+Quadro 1 - Fragilidades (F) e oportunidades de melhoria (O) apontadas por segmento no ano de 
+2022 e ações propostas para saná-las. 
+Respostas: 5- Concordo totalmente a 1- Discordo totalmente, NSA/NS- não se aplica /não sei. 
+ 
+Eixo/Questão 
+Segmento 
+Média 
+Tipo 
+Ações Propostas 
+Situação atual 
+da ação 
+Eixo – Avaliação das políticas de desenvolvimento institucional pelos servidores 2022 
+(Q1)  
+Há articulação 
+entre missão, 
+visão e valores da 
+UFMS e as 
+políticas de 
+ensino, pesquisa e 
+extensão, além de 
+empreendedoris
+mo, inovação e 
+sustentabilidade 
+(metodologia, 
+avaliação, 
+ferramentas).  
+Servidores 
+3,00 
+O 
+Entrar em contato com a AGECOM, para 
+melhorar a comunicação, pois a direção do 
+CPAR acredita que a Missão, a visão e os 
+valores são operacionalizados nas políticas 
+de ensino, pesquisa e extensão, além de 
+empreendedorismo, 
+inovação 
+e 
+sustentabilidade. 
+ 
+Informações são disponibilizadas nos sites, 
+intranet, no e-mail pelo clipping e pelas 
+redes sociais, no ACONTECEU. 
+Encaminhada 
+(Q2) 
+Existem 
+programas e 
+ações vinculadas 
+aos 17 Objetivos 
+do 
+Desenvolvimento 
+Sustentável 
+(ODS), como, por 
+exemplo, 
+campanhas de 
+saúde e bem-
+estar, de redução 
+no consumo de 
+água e energia, e 
+de 
+sustentabilidade. 
+Servidores 
+3,33 
+O 
+Em 2022, foi criada pela direção a Comissão 
+Especial 
+responsável 
+por 
+acompanhar, 
+monitorar e apontar necessidades relativas 
+ao desenvolvimento sustentável do Câmpus 
+de Paranaíba, pautando-se no Plano de 
+Gestão de Logística Sustentável da Fundação 
+Universidade Federal de Mato Grosso do Sul 
+- UFMS, para o período de 2022- 2024. A 
+direção irá solicitar um plano de ações para 
+2023. 
+ 
+Também foi criado em 2024, a Comissão 
+Especial responsável por realizar diagnóstico 
+e 
+apontar 
+as 
+demandas 
+sobre 
+a 
+acessibilidade no Câmpus de Paranaíba.  A 
+direção irá solicitar um plano de ações para 
+2023. 
+Solicitar a comissão a divulgação das ações. 
+ 
+A direção solicitará a DIDES a melhoria da 
+comunicação com os servidores 
+Encaminhado 
+(Q3) 
+Existem ações 
+afirmativas de 
+defesa e 
+promoção dos 
+direitos humanos 
+e da igualdade 
+étnico-racial. 
+Servidores 
+3,00 
+O 
+Continuar com as ações já realizadas pelos 
+serviços de Assistência Social e Psicologia do 
+CPáRà͞ agostoàLilĄs͟ àeà͞ “eteŵďƌoàáŵaƌelo͟ ,à
+além de solicitar à psicologia e a assistente 
+social o desenvolvimento de novas ações 
+Encaminhado 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 27
+08/03/2023
+N° 8001
+Pg. 151
+
+===== PAGINA 28 =====
+27 
+ 
+(Q4)  
+Existem ações 
+para o incentivo 
+da produção 
+artística, cultural 
+e esportiva. 
+Servidores 
+3,67 
+O 
+Foi criada, pela  PORTARIA Nº 86-
+GAB/CPAR/UFMS, DE 21 DE OUTUBRO DE 
+2022.  A comissão de Cultura do Câmpus de 
+Paranaíba, que irá desenvolver ações 
+durante o ano de 2023. Em 03/03/2023, a 
+direção solicitou um plano de trabalho. 
+ 
+Em 
+andamento 
+Eixo – Avaliação das políticas de ensino pelos professores, coordenadores de curso de graduação e pós-
+graduação e diretor 2022 
+(Q2) As 
+disciplinas/ativida
+des propiciam 
+experiências 
+inovadoras de 
+aprendizagem, 
+como trabalho em 
+equipe e o 
+desenvolvimento 
+de competências 
+reflexivas e 
+críticas. 
+Docente 
+de 
+Graduação
+, 
+coordenad
+or e 
+diretor 
+3,33 
+O 
+A direção solicitou às coordenações que 
+incentivem seus professores a participarem 
+das capacitações da AGEAD e Prograd, além 
+de solicitar aos colegiados que avaliem a ͞
+eŶtƌega͟ à dosà ĐoŶteúdosà dasà disĐipliŶas,à
+com metodologias ativas 
+Encaminhado 
+(Q7) Houve 
+articulação de 
+ações da pós-
+graduação com a 
+graduação 
+(grupos de 
+estudo/pesquisa, 
+iniciação 
+científica, atuação 
+docente), quando 
+houver pós-
+graduação. 
+Docente 
+de 
+Graduação
+, 
+coordenad
+or e 
+diretor 
+3,00 
+O 
+A Direção irá solicitar a PROPP à vinculação 
+de docentes nos programas de strictu 
+sensu, com a possibilidade de atuarem 
+remotamente.  
+ 
+No CPAR, está em andamento a II turma do 
+MBA em Gestão Estratégias de 
+Organizações e a III turma está em processo 
+de abertura das inscrições. Em 03/03/23, a 
+direção irá solicitar um esforço das 
+coordenações dos cursos de Matemática, 
+Psicologia e Medicina Veterinária a 
+realização de estudos sobre a viabilidade de 
+ĐƌiaçĆoàdeàŶovosàMBá’s.0ϯ/0ϯ 
+ 
+Mensalmente é divulgado no site do CPAR o ͞
+joƌŶalziŶho͟ àáCONTECEU,àƋueàteŵàoà
+propósito de comunicar as ações realizadas 
+na unidade, inclusive, envolvendo a 
+articulação da graduação e da Pós. 
+ 
+Será solicitado aos docentes que informem 
+os Grupos de Pesquisa e projetos ativos 
+para atualização no site do CPAR 
+ 
+Foi aprovado no COUN RESOLUÇÃO Nº 225-
+COUN/UFMS, DE 29 DE SETEMBRO DE 2022, 
+Mestrado em Empreendedorismo e 
+Inovação, nível profissional, com área de 
+concentração 
+em Mercadologia - Gestão de Organizações 
+Sustentáveis, multicâmpus, nos Câmpus de 
+Encaminhado 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 28
+08/03/2023
+N° 8001
+Pg. 152
+
+===== PAGINA 29 =====
+28 
+ 
+Aquidauana - CPAQ, Naviraí - CPNV e 
+Paranaíba – CPAR, que está em processo de 
+avaliação na CAPES; 
+Eixo - Avaliação da política de acompanhamento de egressos pelo diretor e pelos coordenadores de curso de 
+graduação e pós-graduação 2022 
+(Q3) Existe 
+acompanhamento 
+de egresso 
+Diretor e 
+coordenad
+or 
+2,67 
+F 
+Na 
+UFMS 
+há 
+uma 
+política 
+de 
+acompanhamento 
+dos 
+egressos 
+(RESOLUÇÃO Nº 89-COUN/UFMS, DE 9 DE 
+ABRIL DE 2021), que é operacionaliza pelo 
+site https://egressos.ufms.br/ 
+ 
+Além disso, o curso de Administração possui 
+um questionário disponível no site do CPAR 
+https://docs.google.com/forms/d/e/1FAIpQ
+LSe56aGS9-
+0QxrmRI6u86uYFYStnNLSnzJ5B_eT_OT5v8g
+Y10w/viewform para acompanhamento dos 
+egressos. 
+ 
+A direção do CPAR irá solicitar um esforço 
+adicional das coordenações de curso do 
+CPAR, a implementação de uma ferramenta 
+para acompanhamento dos egressos. 
+Em 
+andamento 
+Eixo – Infraestrutura 2022 
+Espaço esportivo 
+Comunida
+de UA 
+2,77 
+F 
+Na reunião de Gestão, promovida pela 
+Reitoria, com todas as Pró-Reitores e 
+Diretores, realizada em 01/03/23, no 
+complexo Multiuso Prof. Dercir P. de 
+Oliveira, houve uma promessa do Reitor e 
+uma um planejamento da Reitoria no 
+sentido de viabilizar uma quadra coberta 
+paras as unidades 
+Encaminhado 
+Espaço de 
+alimentação 
+(copa, Rus, 
+cantina) 
+Comunida
+de UA 
+3,60 
+O 
+A SECAE realizará em 2023 um estudo de 
+viabilidade para identificar a demanda. 
+ 
+A UEMS está iniciando a construção de um 
+Restaurante Universitário, no qual poderá 
+ser celebrado uma parceria. 
+ 
+A direção irá tentar juntos aos empresários 
+do setor de restaurantes a construção de 
+uma parceria no sentido de fornecer preços 
+subsidiados aos estudantes do CPAR. 
+Em 
+andamento 
+Parada de Ônibus 
+e carona amiga 
+Comunida
+de UA 
+3,63 
+O 
+Em 2023, será instalado no CPAR um ponto 
+de ônibus em frente à guarita, conforme 
+informação na Reunião de Gestão no dia 
+01/03/23 
+ 
+Encaminhada 
+Transporte 
+Comunida
+de UA 
+3,40 
+O 
+Será enviado um novo oficio à Prefeitura 
+Municipal e a Câmara Municipal, pedindo 
+providências. 
+Em 
+andamento 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 29
+08/03/2023
+N° 8001
+Pg. 153
+
+===== PAGINA 30 =====
+29 
+ 
+Eixo – Avaliação da Imagem Geral 
+(Q1) Recomendo 
+a UFMS como um 
+bom lugar para 
+trabalhar 
+Servidores 
+3,67 
+O 
+A direção irá promover uma pesquisa de 
+satisfação com os servidores 
+Em 
+andamento 
+* Estudantes de graduação (EG), de grad. EAD (GEAD), de pós-graduação stricto sensu (PGS), de residência (PGR), 
+professores (Do), diretor (Di), coordenadores de graduação (CG), de pós-graduação (CPG), técnicos-administrativos (TA). 
+Fonte: Direção (ações propostas). 
+ 
+ 
+Considerações sobre as respostas à questão aberta: 
+ 
+ 
+Quadro 4 - Ações propostas pela Direção para sanar fragilidades apontadas em 2021 e situação atual 
+Pontos Negativos 
+Solicitante 
+Ações 
+Falta de RU, quadra esportiva e espaço de 
+convivência.  
+Comunidade UA 
+A SECAE realizará em 2023 um estudo de 
+viabilidade para identificar a demanda. 
+ 
+A UEMS está iniciando a construção de um 
+Restaurante Universitário, no qual poderá 
+ser celebrado uma parceria. 
+ 
+A direção irá tentar juntos aos empresários 
+do setor de restaurantes a construção de 
+uma parceria no sentido de fornecer preços 
+subsidiados aos estudantes do CPAR. 
+Falta de transporte coletivo na cidade 
+Estudantes 
+Será enviado um novo oficio à Prefeitura 
+Municipal e a Câmara Municipal, pedindo 
+providências. 
+ 
+ 
+ 
+Como a direção utiliza os resultados da avaliação? 
+ 
+A partir dos resultados da avaliação institucional, a Direção do CPAR criou comissões sobre 
+Cultura, Desenvolvimento Sustentável e Acessibilidade, gerando demandas à Prefeitura e suas 
+secretarias, além de informar a Reitoria e Pró-reitoras as necessidades dos estudantes e servidores 
+do CPAR.  
+ 
+De acordo com resultados da avaliação atual, a comunidade percebeu as implementações feitas? Se não, 
+por quê? 
+A Direção, juntamente com a comissão de Avaliação Institucional irá percorrer as salas de 
+aulas, fazer reuniões com os servidores a fim de informar os encaminhamentos e as ações 
+desenvolvidas. 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 30
+08/03/2023
+N° 8001
+Pg. 154
+
+===== PAGINA 31 =====
+30 
+ 
+4. 
+AVALIAÇÃO DOS CURSOS DE GRADUAÇÃO 
+ 
+4.1 CURSO DE ADMINISTRAÇÃO 
+ 
+Identificação do curso 
+ Nome do curso: ADMINISTRAÇÃO (Código E-mec: 52136) 
+ Título acadêmico: Bacharel em Administração 
+ Modalidade: Presencial 
+ Turno: Noturno 
+ Duração (UFMS): mínimo de 8 semestres e máximo de 12 semestres   
+ Implantação: 2001 
+ Autorização: Portaria – SESU/MEC nº 1.010, de 29-11-2006, D.O.U. nº 230, de 01-12-2006 
+ Reconhecimento/Renovação: Portaria – SERES/MEC nº 211, de 25-6-2020, D.O.U. nº 128, de 
+7-7-2020 
+ Carga horária para integralização: 3.015 horas 
+ 
+O curso de Bacharel em Administração da Universidade Federal de Mato Grosso do Sul 
+(UFMS) em Paranaíba-MS foi criado em maio de 2001, com ingresso de acadêmicos no Vestibular 
+de Inverno 2001. As atividades acadêmicas ocorreram inicialmente em escolas cedidas e a partir de 
+2007, com a construção de instalações próprias, as atividades foram definitivamente transferidas 
+para o CPAR. O curso de Administração tem como perfil do Bacharel em Administração um 
+profissional que disponha de capacidades de atuação no mercado de trabalho, com potencialidade 
+de autoafirmação e do exercício profissional.  
+Para mais informações, acesse: https://cpar.ufms.br/graduacao/administracao/  
+ 
+4.1.1 Percepção da comunidade Universitária 
+ 
+4.1.1.1 Avaliação da Coordenação 
+ 
+A seguir são apresentados os resultados da avaliação acerca da coordenação de curso. 
+ 
+ Tabela 20 - Avaliação da coordenação pelo coordenador (autoavaliação). 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,00 
+25,00 
+50,00 
+25,00 
+0,00 
+0,00 
+0,00 
+Q2 
+4,75 
+75,00 
+25,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q3 
+3,75 
+25,00 
+50,00 
+0,00 
+25,00 
+0,00 
+0,00 
+Q4 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q5 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q6 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 31
+08/03/2023
+N° 8001
+Pg. 155
+
+===== PAGINA 32 =====
+31 
+ 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 -Divulguei informações e documentos da UFMS e do Curso, relacionados a seu 
+funcionamento, como, por exemplo: Plano de Desenvolvimento Institucional da 
+UFMS (PDI), integrado ao Projeto Pedagógico Institucional (PPI), Plano de 
+Desenvolvimento da Unidade (PDU), Regulamentos e Projeto Pedagógico. 
+Q2 - Divulguei oportunidades para participação dos estudantes em programas de 
+ensino (monitoria, ligas acadêmicas, grupos de estudo), pesquisa (editais, iniciação 
+científica), extensão, internacionalização, empreendedorismo, inovação, cultura, 
+esporte (editais, projetos, eventos/ações) e de assistência ao estudante (serviços, 
+atendimentos, auxílios). 
+Q3 - Propus melhorias no curso a partir dos resultados de avaliação institucional 
+(autoavaliação e avaliações externas). 
+Q4 - Desempenhei adequadamente suas funções de gestão, e esteve disponível no 
+horário de atendimento da UFMS. 
+Q5 - O Colegiado de Curso desempenhou adequadamente suas funções. 
+Q6 - O Núcleo Docente Estruturante (NDE), ou Núcleo Docente Assistencial 
+Estruturante (NDAE) quando curso de residência, desempenhou adequadamente 
+suas funções. 
+ 
+Com relação à autoavaliação da coordenação, destaca-se, conforme tabela 20, a 
+oportunidade de melhoria no que diz respeito à utilização mais efetiva dos resultados da avaliação 
+institucional na proposição de soluções e enfrentamento às demandas do curso. Nesse sentido, a 
+coordenação deverá apontar, no quadro 5, quais ações serão realizadas visando a melhoria no 
+resultado deste item. As demais questões apresentam média igual ou superior a 4.  
+ 
+Tabela 61 - Avaliação da coordenação pelos estudantes. 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,64 
+68,32 
+13,37 
+8,42 
+0,00 
+0,50 
+9,41 
+Q2 
+4,62 
+71,78 
+15,35 
+8,42 
+1,49 
+0,00 
+2,97 
+Q3 
+4,71 
+74,26 
+16,83 
+3,96 
+0,99 
+0,00 
+3,96 
+Q4 
+4,57 
+67,33 
+16,34 
+7,43 
+0,99 
+1,49 
+6,44 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - A Coordenação divulgou informações e documentos da UFMS e do Curso 
+relacionados a seu funcionamento, por exemplo, Plano de Desenvolvimento 
+Institucional da UFMS (PDI) integrado ao Projeto Pedagógico Institucional (PPI), 
+Plano de Desenvolvimento da Unidade (PDU), Regulamentos e Projeto Pedagógico. 
+Q2 - A Coordenação divulgou oportunidades para participação dos estudantes em 
+programas de ensino (monitoria, ligas acadêmicas, grupos de estudo), pesquisa 
+(editais, iniciação científica), extensão, internacionalização, empreendedorismo, 
+inovação, cultura, esporte (editais, projetos, eventos/ações) e de assistência ao 
+estudante (serviços, atendimentos, auxílios). 
+Q3 - A Coordenação esteve disponível, no horário da UFMS, para atendimento aos 
+estudantes. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 32
+08/03/2023
+N° 8001
+Pg. 156
+
+===== PAGINA 33 =====
+32 
+ 
+Q4 - Foram oferecidas oportunidades aos estudantes para atuarem como 
+representantes em Órgãos Colegiados, pela entidade de representação estudantil 
+(DCE). 
+ 
+No que diz respeito à avaliação da coordenação pelos estudantes, observa-se, na tabela 21, 
+uma percepção muito favorável. Em todos os itens avaliados, a coordenação ficou com conceito 
+médio acima de 4,5. Além disso, mais de 80% dos respondentes apontaram o conceito 5 ou 4 como 
+resposta às questões propostas. 
+ 
+4.1.1.2 Avaliação das Disciplinas e desempenho dos professores e Estudantes 
+ 
+A seguir são apresentados os resultados da avaliação acerca de disciplinas e professores. 
+ 
+Tabela 22 – Avaliação das disciplinas e professores pelos Estudantes 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,60 
+73,23 
+15,32 
+5,99 
+2,31 
+1,36 
+1,79 
+Q2 
+4,57 
+68,92 
+14,93 
+6,67 
+2,72 
+1,05 
+1,14 
+Q3 
+4,65 
+74,55 
+15,68 
+4,83 
+1,19 
+1,36 
+2,39 
+Q4 
+4,65 
+77,35 
+9,92 
+5,88 
+1,76 
+1,67 
+3,42 
+Q5 
+4,61 
+75,60 
+13,62 
+6,03 
+1,86 
+1,86 
+1,03 
+Q6 
+4,74 
+80,66 
+13,04 
+3,35 
+1,15 
+0,76 
+1,04 
+Q7 
+4,77 
+81,23 
+10,34 
+3,73 
+0,52 
+0,92 
+3,26 
+Q8 
+4,81 
+87,13 
+7,75 
+2,51 
+0,89 
+0,89 
+0,85 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Os Planos ou Programas de Ensino (ementa, programação, 
+avaliações, bibliografias) foram apresentados no início das aulas, 
+atividades e/ou serviço e foram cumpridos adequadamente. 
+Q2 - As bibliografias indicadas estavam disponíveis na Biblioteca física 
+e/ou virtual da UFMS. 
+Q3 - Houve coerência entre os conteúdos/habilidades abordadas e as 
+avaliações. 
+Q4 - Os prazos previstos para a divulgação/entrega das notas e frequência 
+foram cumpridos. 
+Q5 - Os docentes/tutores e/ou preceptores apresentaram didática e 
+competência 
+técnica 
+adequadas 
+nas 
+aulas/atividades/serviço 
+(organização, domínio de conteúdo, uso de recursos/TICs). 
+Q6 - Os docentes/tutores e/ou preceptores foram assíduos e pontuais nas 
+aulas, atividades e/ou serviço. 
+Q7 - Os docentes/tutores e/ou preceptores estiveram disponíveis, dentro 
+do horário de trabalho na UFMS, para atendimento aos estudantes. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 33
+08/03/2023
+N° 8001
+Pg. 157
+
+===== PAGINA 34 =====
+33 
+ 
+Q8 - Os docentes/tutores e/ou preceptores tiveram bom relacionamento 
+com os estudantes, considerando ética, respeito e cordialidade. 
+ 
+Sobre a avaliação das disciplinas e professores pelos estudantes, observa-se, a partir tabela 
+22, um excelente desempenho dos docentes em todos os itens avaliados. A média para todas as 
+questões situou-se acima de 4,5 e, novamente, mais de 80% dos respondentes apontaram o 
+conceito 5 ou 4 como resposta às questões propostas. 
+ 
+Tabela 23 - Avaliação dos professores quanto ao seu próprio desempenho nas disciplinas 
+ministradas 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,92 
+89,82 
+7,91 
+0,00 
+0,00 
+0,00 
+2,27 
+Q2 
+4,84 
+80,79 
+10,72 
+2,25 
+0,00 
+0,00 
+6,25 
+Q3 
+4,85 
+83,05 
+14,12 
+0,00 
+0,00 
+0,00 
+2,82 
+Q4 
+4,89 
+88,14 
+10,73 
+0,00 
+0,00 
+0,00 
+1,13 
+Q5 
+4,89 
+87,57 
+11,30 
+0,00 
+0,00 
+0,00 
+1,13 
+Q6 
+4,95 
+94,35 
+3,95 
+0,56 
+0,00 
+0,00 
+1,13 
+Q7 
+4,92 
+89,82 
+7,91 
+0,00 
+0,00 
+0,00 
+2,27 
+Q8 
+4,84 
+80,79 
+10,72 
+2,25 
+0,00 
+0,00 
+6,25 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - O Plano de Ensino (ementa, programação, avaliações, bibliografia) foi 
+apresentado e cumprido adequadamente. 
+Q2 - Os prazos previstos para a divulgação/entrega das notas e 
+lançamento das frequências foram cumpridos. 
+Q3 - Apresentei didática e competência técnica adequada (organização, 
+domínio de conteúdo, uso de recursos/atividades/TICs) na condução das 
+aulas/atividades. 
+Q4 - Fui assíduo e pontual nas aulas/atividades propostas. 
+Q5 - Tive disponibilidade suficiente, dentro do horário de trabalho na 
+UFMS, para atendimento aos estudantes. 
+Q6 - Tive bom relacionamento com os estudantes, considerando ética, 
+respeito e cordialidade. 
+ 
+Os números da tabela 23, que tratam da autoavaliação dos professores quanto ao 
+desempenho nas disciplinas ministradas, corroboram o resultado apresentado pela tabela 23. 
+Portanto, há uma coerência entre a percepção de discentes e docentes acerca do trabalho realizado 
+nas disciplinas. Nesse sentido, todos os itens avaliados apresentam média acima de 4,5 e mais de 
+80% dos docentes indicaram conceitos 5 ou 4 para todas as questões. 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 34
+08/03/2023
+N° 8001
+Pg. 158
+
+===== PAGINA 35 =====
+34 
+ 
+4.1.1.3 Questão aberta (estudantes): Disciplinas e desempenho do professor nas disciplinas 
+ 
+Pontos positivos: Professores apresentam competências para ministrarem as disciplinas 
+atribuídas a eles. 
+Pontos negativos: Em casos isolados, houve discrepância entre o conteúdo apresentado em 
+sala e aquele cobrado em prova. 
+Sugestões / Outros: Ampliação dos instrumentos/recursos didáticos em sala de aula. 
+ 
+4.1.1.4 Desempenho estudantil 
+ 
+A seguir são apresentados os resultados da avaliação acerca do desempenho estudantil. 
+ 
+Tabela 74 - Avaliação dos Estudantes quando ao próprio desempenho nas disciplinas 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,33 
+53,24 
+29,10 
+12,91 
+2,70 
+0,80 
+1,26 
+Q2 
+4,37 
+53,84 
+31,82 
+9,52 
+3,55 
+0,28 
+0,99 
+Q3 
+4,43 
+59,31 
+26,21 
+10,47 
+2,06 
+0,87 
+1,08 
+Q4 
+4,25 
+48,51 
+32,61 
+12,70 
+3,47 
+1,52 
+1,19 
+Q5 
+4,26 
+56,42 
+17,93 
+12,39 
+5,80 
+2,65 
+4,82 
+Q6 
+4,83 
+87,22 
+8,38 
+2,36 
+0,73 
+0,41 
+0,91 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Fui atento e participativo nas aulas/atividades, e me dediquei aos 
+estudos. 
+Q2 - Fui assíduo e pontual (frequência e permanência) nas 
+aulas/atividades. 
+Q3 - Assimilei adequadamente os conteúdos abordados. 
+Q4 - Tive iniciativa de contato com o docente e/ou tutor em caso de 
+dúvidas ou dificuldades nas aulas/atividades. 
+Q5 -Tive bom relacionamento com o docente e/ou tutor, considerando 
+ética, respeito e cordialidade. 
+ 
+A tabela 24 aponta que os estudantes têm uma percepção muito satisfatória em relação ao 
+seu próprio desempenho nas disciplinas. Todas as médias ficaram acima de 4,2 e mais de 70% dos 
+respondentes indicaram conceito 5 ou 4 em todos os itens avaliados. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 35
+08/03/2023
+N° 8001
+Pg. 159
+
+===== PAGINA 36 =====
+35 
+ 
+Tabela 85 - Avaliação do desempenho estudantil quanto às demais atividades acadêmicas 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+3,76 
+34,65 
+23,76 
+27,23 
+7,43 
+5,45 
+1,48 
+Q2 
+4,04 
+40,59 
+26,24 
+23,76 
+3,47 
+1,98 
+3,96 
+Q3 
+3,71 
+33,66 
+19,31 
+27,23 
+10,40 
+4,46 
+4,94 
+Q4 
+4,77 
+82,67 
+11,39 
+5,94 
+0,00 
+0,00 
+0,00 
+Q5 
+4,37 
+59,90 
+22,77 
+13,86 
+1,49 
+1,98 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Busco participar de atividades (eventos, projetos, oficinas e/ou 
+grupos de estudo) relacionadas à área do meu curso, na UFMS ou 
+externamente. 
+Q2 - Tenho habilidade/conhecimento para utilizar as Tecnologias de 
+Informação e Comunicação (TICs). 
+Q3 - Contribuo para o desenvolvimento do curso por meio de participação 
+ativa nas aulas/atividades, publicações científicas, pedidos de patentes, 
+organização de eventos entre outros. 
+Q4 - Tenho postura ética nas aulas/atividades (respeito à coletividade, 
+observância às normas internas e externas, e relacionamento com 
+docentes, colegas e pacientes/pessoas atendidas, se for o caso). 
+Q5 - Acesso com frequência adequada meu e-mail institucional e os canais 
+oficiais de comunicação para obter informações sobre a UFMS. 
+ 
+Com relação ao desempenho nas demais atividades acadêmicas, a autoavaliação dos 
+discentes, descrita na tabela 25, denota duas oportunidades de melhoria. Em primeiro lugar, a busca 
+pela participação em atividades (eventos, projetos, oficinas e/ou grupos de estudo) relacionadas à 
+área do meu curso (média: 3,76) e, em segundo lugar, a percepção sobre a contribuição para o 
+desenvolvimento do curso por meio de participação ativa nas aulas/atividades, publicações 
+científicas, pedidos de patentes, organização de eventos entre outros (média: 3,71). As demais 
+questões do eixo apresentam média acima de 4. 
+ 
+Tabela 26 - Avaliação do desempenho dos Estudantes, pelos professores 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,16 
+42,37 
+32,77 
+21,47 
+1,69 
+0,56 
+1,14 
+Q2 
+4,09 
+38,98 
+33,90 
+22,03 
+3,39 
+0,56 
+1,14 
+Q3 
+4,18 
+51,41 
+24,29 
+15,25 
+5,65 
+2,26 
+1,14 
+Q4 
+4,67 
+70,06 
+24,86 
+3,95 
+0,00 
+0,00 
+1,13 
+Q5 
+4,15 
+33,33 
+46,33 
+13,56 
+1,69 
+0,56 
+4,53 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Os estudantes foram atentos e participativos nas aulas/atividades. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 36
+08/03/2023
+N° 8001
+Pg. 160
+
+===== PAGINA 37 =====
+36 
+ 
+Q2 - Os estudantes foram assíduos e pontuais (frequência e permanência) 
+nas aulas/atividades. 
+Q3 - Os estudantes tiveram iniciativa de entrar em contato comigo em 
+caso de dúvidas ou dificuldades nas aulas/atividades. 
+Q4 - Os estudantes mostraram postura ética (respeito à coletividade, 
+observância às normas internas e externas, relacionamento comigo e com 
+os colegas nas aulas/atividades e no serviço (quando existir). 
+Q5 - Os estudantes assimilaram adequadamente os conteúdos 
+abordados. 
+ 
+A avaliação do desempenho dos estudantes pelos professores, observada na tabela 26, 
+corrobora o resultado verificado na tabela 25. Ou seja, há uma coerência entre a visão de docentes 
+e discentes acerca do desempenho desses últimos nas respectivas disciplinas do curso. Nesse 
+sentido, todas as questões do eixo obtiveram médias superiores à 4. Ainda, mais de 70% dos 
+respondentes indicaram conceitos 5 ou 4 para todas as questões propostas para este tema. 
+ 
+4.1.1.5  Infraestrutura Física  
+ 
+Tabela 27 - Avaliação da Infraestrutura do curso 
+Item 
+Média 
+5(%) 
+4(%) 
+3(%) 
+2(%) 
+1(%) 
+NA(%) 
+Laboratórios de Informática 
+4,66 
+66,67 17,89 
+6,10 
+0,41 
+0,00 
+8,93 
+Acesso à internet no Câmpus 
+4,04 
+50,00 19,11 18,29 
+7,32 
+4,47 
+0,81 
+Ambiente Virtual de Aprendizagem 
+(AVA/UFMS)** 
+4,60 
+69,11 20,73 
+6,50 
+0,81 
+0,81 
+2,04 
+Laboratórios, setores e ambientes para 
+atividades práticas 
+(aulas/atividades/serviços) 
+4,43 
+53,66 22,36 
+7,72 
+2,85 
+0,81 
+12,60 
+Biblioteca 
+4,72 
+79,67 14,23 
+3,66 
+2,03 
+0,00 
+0,41 
+Acervo físico e/ou virtual 
+4,52 
+65,85 18,70 
+8,54 
+2,85 
+0,41 
+3,65 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder. 
+Conforme tabela 27, a avaliação da infraestrutura do curso apresenta resultado muito 
+satisfatório. Todos os itens avaliados obtiveram média superior à 4. Além disso, ao menos 70% dos 
+respondentes indicaram conceito 5 ou 4 para todos os itens avaliados. No entanto, é preciso 
+reconhecer que oà iteŵà͞ áĐessoà ăà IŶteƌŶetà Ŷoà Cąŵpus͟ à ;ŵĠdia:à ϰ,0ϰͿà ŵeƌeĐeà ateŶçĆoà poƌà teƌà
+recebido conceito 1, 2 ou 3 por mais de 30% dos respondentes. 
+ 
+ 
+4.1.1.6 Questão aberta geral 
+ 
+Pontos positivos: Papel desempenhado pela Universidade na vida dos acadêmicos e da 
+comunidade local. 
+Pontos negativos: Infraestrutura de iluminação; Conservação dos espaços (jardins, prédios, 
+equipamentos esportivos) no Câmpus; e, Transporte universitário. 
+Sugestões / Outros: Melhoria do acesso à internet; Melhoria dos equipamentos para práticas 
+esportivas; e, Substituição de cadeiras e mesas (carteiras) por modelos mais confortáveis. 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 37
+08/03/2023
+N° 8001
+Pg. 161
+
+===== PAGINA 38 =====
+37 
+ 
+ 
+4.1.2 Gestão do curso e os processos de avaliação interna e externa  
+ 
+4.1.2.1 Avaliação interna: Plano de ação do curso 
+ 
+Seguem as considerações da Coordenação após a análise do relatório enviado pela CSA. 
+Quadro 5 - Ações propostas pela coordenação para sanar as Fragilidades apontadas em 2021 e sua situação 
+atual 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 38
+08/03/2023
+N° 8001
+Pg. 162
+
+===== PAGINA 39 =====
+38 
+ 
+Eixo/Questão 
+Segmentos 
+Média 
+Oportunidade de Melhoria 
+Ações Propostas 
+Situação atual da ação: 
+encaminhada, 
+realizada, em 
+andamento etc. 
+Eixo – Avaliação do desempenho estudantil nas disciplinas pelos docentes – 2021/1. 
+(Q002) – Os estudantes foram assíduos e 
+pontuais (frequência e permanência) nas 
+aulas/atividades. 
+Docente de 
+Graduação 
+3,74 
+Criar mecanismo que identifiquem as causas 
+dos atrasos ou faltas. 
+Conversar com os estudantes que costumeiramente 
+apresentam problemas de atraso ou faltas com vistas 
+encontrar soluções adequadas. 
+ Ação realizada 
+Eixo – Avaliação do desempenho estudantil nas disciplinas pelos docentes – 2021/2 
+(Q001) – Os estudantes foram atentos e 
+participativos nas aulas/atividades. 
+Docente de 
+Graduação 
+3,84 
+Encontrar diferentes metodologias que 
+estimulem a maior participação do 
+estudante. 
+Estimular os estudantes a participarem ativamente 
+nas aulas, bem como que os professores usem 
+mecanismo que estimulem todos a participarem das 
+aulas. 
+Ação encaminhada aos 
+professores e em 
+realização, por meio de 
+metodologias mais 
+ativas. 
+(Q002) – Os estudantes foram assíduos e 
+pontuais (frequência e permanência) nas 
+aulas/atividades. 
+Docente de 
+Graduação 
+3,95 
+Criar mecanismo que identifiquem as causas 
+dos atrasos ou faltas. 
+Conversar com os estudantes que costumeiramente 
+apresentam problemas de atraso ou faltas com vistas 
+encontrar soluções adequadas. 
+ Ação realizada 
+(Q003) – Os estudantes tiveram iniciativa de 
+entrar em contato comigo em caso de 
+dúvidas ou dificuldades nas 
+aulas/atividades. 
+Docente de 
+Graduação 
+3,95 
+Melhorar o relacionamento entre o 
+professor e o estudante. 
+Estimular os estudantes a participarem ativamente 
+nas aulas. E que procurem os professores para dirimir 
+dúvidas. 
+Ação realizada a partir 
+do contato mais direto e 
+assíduo com os alunos 
+(Q005) Os estudantes assimilaram 
+adequadamente os conteúdos abordados 
+Docente de 
+Graduação 
+3,83 
+Ampliar as diferentes metodologias de 
+ensino aprendizagem. 
+Adotar diferentes metodologias que possibilitem a 
+inclusão dos diferentes perfis dos estudantes. 
+Ação encaminhada aos 
+professores e em 
+realização, por meio de 
+metodologias mais 
+ativas. 
+Eixo – Avaliação do desempenho estudantil nas disciplinas pelos estudantes (autoavaliação) – 2021/1 
+Questão(Q005) – Tive iniciativa de entrar 
+em contato com o docente em caso de 
+dúvidas ou dificuldades na disciplina. 
+Estudante 
+de 
+Graduação  
+3,97 
+Melhorar o relacionamento entre o 
+professor e o estudante. 
+Estimular os estudantes a serem participativos nas 
+aulas. Da mesma forma, que procurem os professores 
+para dirimir dúvidas. 
+Ação realizada a partir 
+do contato mais direto e 
+assíduo com os alunos 
+Eixo  –  Avaliação  do desempenho estudantil geral pelos estudantes (autoavaliação) – 2021/2 
+(Q001) – Busco participar de atividades 
+(eventos, projetos, oficinas e/ou grupos de 
+estudo) relacionadas à área do meu curso, 
+na UFMS ou externamente. 
+Estudante 
+de 
+Graduação  
+3,97 
+Granjear maior grupo de acadêmicos para 
+ampliar as possibilidades de assimilar e 
+difundir o conhecimento. 
+Estimular os estudantes a acessarem a página do 
+CPAR. Outrossim, manter atualizadas as 
+oportunidades de participação do acadêmico nas 
+diferentes atividades. 
+Ação realizada a partir 
+da divulgação dos meios 
+de comunicação 
+existentes no curso 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 39
+08/03/2023
+N° 8001
+Pg. 163
+
+===== PAGINA 40 =====
+39 
+ 
+ –  
+(Q003) – Contribuo para o desenvolvimento 
+do curso por meio de participação ativa nas 
+aulas/ atividades, publicações científicas, 
+pedidos de patentes, organização de 
+eventos entre outros. 
+Estudante 
+de 
+Graduação  
+3,76 
+  
+Estimular os estudantes a participarem ativamente da 
+vida acadêmica: nas aulas e/ou atividades de ensino 
+pesquisa e extensão. 
+Ação encaminhada aos 
+professores e em 
+realização, por meio de 
+metodologias mais 
+ativas e divulgação de 
+oportunidades múltiplas 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 40
+08/03/2023
+N° 8001
+Pg. 164
+
+===== PAGINA 41 =====
+40 
+ 
+- Outras ações/melhorias importantes realizadas ou considerações, de acordo com a coordenação: 
+não se aplica. 
+  
+A seguir estão apresentadas as fragilidades ou oportunidades de melhorias apontadas na 
+autoavaliação institucional de 2022     e as ações propostas de acordo com a Coordenação de curso, 
+considerando: maior percentual em (sem contar as respostas NS/NSA) escores 1 + 2 = Fragilidade, 
+escore 3 = Oportunidade de melhoria e escores 4 + 5 = Bem avaliado. 
+ 
+Quadro 6 - Fragilidades (F) e oportunidades de melhoria (O) apontadas por segmento no ano de 
+2022 e ações propostas para saná-las. 
+Respostas: 5- Concordo totalmente a 1- Discordo totalmente, NSA/NS- não se aplica /não sei. 
+  
+Segmentos* 
+Média 
+Tipo 
+Ações Propostas 
+Eixo – 
+Desenvolvimento 
+Institucional: 
+Coordenação de Curso 
+ 
+ 
+ 
+ 
+Propus melhorias no 
+curso a partir dos 
+resultados de avaliação 
+institucional 
+(autoavaliação e 
+avaliações externas). 
+ 
+CG 
+3,75 
+O 
+A partir das fragilidades identificadas pela 
+autoavaliação, aplicar medidas pontuais 
+visando eliminar os pontos fracos do curso. 
+Possíveis ações: envolvimento de todo 
+corpo docente em diferentes projetos, 
+realização de palestras/oficinas com o apoio 
+da Empresa Júnior, contato direto e 
+contínuo com o aluno para identificar, de 
+forma imediata, pontos de melhoria 
+Eixo - Desempenho 
+Estudantil 
+ 
+ 
+ 
+ 
+Busco participar de 
+atividades (eventos, 
+projetos, oficinas e/ou 
+grupos de estudo) 
+relacionadas à área do 
+meu curso, na UFMS ou 
+externamente. 
+EG 
+3,76 
+O 
+Divulgação imediata e permanente da ação 
+(projetos/oficinas/cursos, etc) como forma 
+de estimular a participação do aluno, além 
+de estimulá-lo ao acesso contínuo da página 
+do curso 
+Contribuo para o 
+desenvolvimento do 
+curso por meio de 
+participação ativa nas 
+aulas/atividades, 
+publicações científicas, 
+pedidos de patentes, 
+organização de eventos 
+entre outros. 
+EG 
+3,71 
+O 
+Desenvolvimento 
+de 
+aulas 
+mais 
+interativas/participativas de forma a estimular 
+os estudantes à participação nas ações, sejam 
+em sala de aula ou em projetos de pesquisa, 
+ensino e extensão 
+* Estudantes de graduação (EG), de grad. EAD (GEAD), professores (Do), coordenadores de graduação (CG). 
+Fonte: Coordenação de curso (ações propostas). 
+ 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 41
+08/03/2023
+N° 8001
+Pg. 165
+
+===== PAGINA 42 =====
+41 
+ 
+4.1.2.2 Avaliações Externas  
+ 
+O curso participou do ENADE em 2022. Ainda não é possível afirmar se o resultado foi 
+satisfatório pelo fato da nota ser divulgada somente no final do segundo semestre de 2023. No 
+entanto, levando em consideração o trabalho contínuo realizado no curso ao longo da formação 
+dos alunos, é esperado um resultado satisfatório. 
+Quais fragilidades foram apontadas?   
+Não identificamos fragilidades. 
+Quais as ações para potencializar os resultados futuros?  
+Melhorar, de forma contínua, as ações de trabalho junto aos alunos do curso 
+De acordo com resultados da avaliação atual, a comunidade do curso percebeu as 
+implementações feitas? Se não, por quê? 
+Sim, tendo em vista a melhora nos índices de participação dos alunos nas aulas e maior 
+contato com a equipe de gestão do curso (coordenação e professores). 
+ 
+4.1.2.3 Atuação do Colegiado e NDE 
+ 
+O colegiado do Curso de Administração é muito atuante no que ser refere a suas atribuições. 
+Todos os membros participam de forma assídua não somente das reuniões, mas também de toda a 
+gestão do curso, propondo e contribuindo com ações pontuais para o seu desenvolvimento. 
+ 
+4.1.2.4 Corpo Docente  
+ 
+Os planos de atividade docente são elaborados de maneira a atender a todas as demandas 
+do curso. Cada professor disponibiliza, também, horários para atendimento individualizado de 
+aluno, seja para sanar dúvidas quanto a conteúdos, ou para orientações gerais sobre a formação 
+acadêmica ou realização de projetos. Estas ações são divulgadas à toda comunidade acadêmica, 
+oportunizando o contato direto com cada docente. De forma geral, o ato de proliferar esta 
+disponibilidade tem fortalecido o desenvolvimento de múltiplas práticas no curso, bem como a 
+ampliação tanto das hard quanto soft skills dos alunos. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 42
+08/03/2023
+N° 8001
+Pg. 166
+
+===== PAGINA 43 =====
+42 
+ 
+4.2 CURSO DE MATEMÁTICA 
+ 
+Identificação do curso 
+ Nome do curso: MATEMÁTICA - LICENCIATURA (Código E-mec: 52139) 
+ Código: 0904 
+ Título acadêmico: Licenciatura   
+ Modalidade: Presencial  
+ Turno de Funcionamento: Noturno, sábado pela manhã e sábado à tarde 
+ Tempo de Duração (UFMS): mínimo de 8 Semestres e máximo de 12 semestres 
+ Implantação: 2001 (RESOLUÇÃO COUN Nº 207 DE 13/07/2001) 
+ Autorização: PORTARIA – SESU / MEC Nº 1.009, DE 29-11-2006, D.O.U. Nº 230, DE 01-12-
+2006 
+ Reconhecimento/Renovação: PORTARIA - SERES / MEC Nº 1.097, DE 24-12- 2015(*) - D.O.U. 
+Nº 249, DE 30-12-2015 
+ Carga horária para integralização: 3213 horas 
+ Unidade Setorial Acadêmica de Lotação: Câmpus de Paranaíba (CPAR)   
+ PPC:  Data de Publicação: 03 de janeiro de 2018.  
+  
+Para mais informações, acesse: https://cpar.ufms.br/files/2022/05/PPC-Matematica.pdf  
+ 
+ 
+4.2.1 Percepção da comunidade Universitária 
+ 
+4.2.1.1 Avaliação da Coordenação 
+ 
+A seguir são apresentados os resultados da avaliação acerca da coordenação de curso. 
+ 
+ Tabela 28 - Avaliação da coordenação pelo coordenador (autoavaliação). 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) NA/NQR/NSA 
+Q1 
+3,00 
+0,00 
+0,00 
+100,00 
+0,00 
+0,00 
+0,00 
+Q2 
+4,00 
+0,00 
+100,0 
+0,00 
+0,00 
+0,00 
+0,00 
+Q3 
+2,00 
+0,00 
+0,00 
+0,00 
+100,00 
+0,00 
+0,00 
+Q4 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q5 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q6 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 -Divulguei informações e documentos da UFMS e do Curso, relacionados a seu 
+funcionamento, como, por exemplo: Plano de Desenvolvimento Institucional da 
+UFMS (PDI), integrado ao Projeto Pedagógico Institucional (PPI), Plano de 
+Desenvolvimento da Unidade (PDU), Regulamentos e Projeto Pedagógico. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 43
+08/03/2023
+N° 8001
+Pg. 167
+
+===== PAGINA 44 =====
+43 
+ 
+Q2 - Divulguei oportunidades para participação dos estudantes em programas de 
+ensino (monitoria, ligas acadêmicas, grupos de estudo), pesquisa (editais, iniciação 
+científica), extensão, internacionalização, empreendedorismo, inovação, cultura, 
+esporte (editais, projetos, eventos/ações) e de assistência ao estudante (serviços, 
+atendimentos, auxílios). 
+Q3 - Propus melhorias no curso a partir dos resultados de avaliação institucional 
+(autoavaliação e avaliações externas). 
+Q4 - Desempenhei adequadamente suas funções de gestão, e esteve disponível no 
+horário de atendimento da UFMS. 
+Q5 - O Colegiado de Curso desempenhou adequadamente suas funções. 
+Q6 - O Núcleo Docente Estruturante (NDE), ou Núcleo Docente Assistencial 
+Estruturante (NDAE) quando curso de residência, desempenhou adequadamente 
+suas funções. 
+ 
+Ao se auto avaliar, a coordenação do Curso de Matemática, entende que precisa melhorar a 
+divulgação de informações e documentos da Universidade e do Curso (Q1). O item sobre propostas 
+de melhorias no curso a partir dos resultados de avaliação institucional requer maior atenção e 
+ações de melhorias (Q3). 
+ 
+ 
+Tabela 9 - Avaliação da coordenação pelos estudantes. 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,67 
+69,44 
+13,89 
+8,33 
+0,00 
+0,00 
+8,33 
+Q2 
+4,66 
+72,22 
+16,67 
+8,33 
+0,00 
+0,00 
+2,78 
+Q3 
+4,66 
+72,22 
+16,67 
+8,33 
+0,00 
+0,00 
+2,78 
+Q4 
+4,64 
+66,67 
+16,67 
+8,33 
+0,00 
+0,00 
+8,33 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - A Coordenação divulgou informações e documentos da UFMS e do Curso 
+relacionados a seu funcionamento, por exemplo, Plano de Desenvolvimento 
+Institucional da UFMS (PDI) integrado ao Projeto Pedagógico Institucional (PPI), 
+Plano de Desenvolvimento da Unidade (PDU), Regulamentos e Projeto Pedagógico. 
+Q2 - A Coordenação divulgou oportunidades para participação dos estudantes em 
+programas de ensino (monitoria, ligas acadêmicas, grupos de estudo), pesquisa 
+(editais, iniciação científica), extensão, internacionalização, empreendedorismo, 
+inovação, cultura, esporte (editais, projetos, eventos/ações) e de assistência ao 
+estudante (serviços, atendimentos, auxílios). 
+Q3 - A Coordenação esteve disponível, no horário da UFMS, para atendimento aos 
+estudantes. 
+Q4 - Foram oferecidas oportunidades aos estudantes para atuarem como 
+representantes em Órgãos Colegiados, pela entidade de representação estudantil 
+(DCE). 
+ 
+Os estudantes avaliaram a coordenação de curso de maneira positiva, inclusive no item 
+divulgação de informações e oportunidades, apontado pela coordenação como não satisfatório. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 44
+08/03/2023
+N° 8001
+Pg. 168
+
+===== PAGINA 45 =====
+44 
+ 
+ 
+ 
+4.2.1.2 Avaliação das Disciplinas e desempenho dos professores e Estudantes 
+ 
+A seguir são apresentados os resultados da avaliação acerca de disciplinas e professores. 
+ 
+Tabela 100 - Avaliação das disciplinas e professores pelos Estudantes 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,78 
+88,79 
+0,86 
+10,34 
+0,00 
+0,00 
+0,00 
+Q2 
+4,62 
+72,20 
+16,60 
+7,88 
+0,00 
+1,24 
+2,07 
+Q3 
+4,60 
+69,29 
+11,62 
+11,20 
+0,00 
+0,83 
+7,05 
+Q4 
+4,79 
+87,07 
+3,45 
+8,62 
+0,00 
+0,00 
+0,86 
+Q5 
+4,59 
+67,63 
+24,90 
+4,15 
+0,83 
+1,24 
+1,24 
+Q6 
+4,65 
+73,67 
+19,05 
+6,16 
+0,00 
+0,84 
+0,28 
+Q7 
+4,66 
+78,45 
+8,62 
+12,93 
+0,00 
+0,00 
+0,00 
+Q8 
+4,68 
+80,08 
+7,05 
+8,71 
+1,24 
+0,83 
+2,07 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Os Planos ou Programas de Ensino (ementa, programação, 
+avaliações, bibliografias) foram apresentados no início das aulas, 
+atividades e/ou serviço e foram cumpridos adequadamente. 
+Q2 - As bibliografias indicadas estavam disponíveis na Biblioteca física 
+e/ou virtual da UFMS. 
+Q3 - Houve coerência entre os conteúdos/habilidades abordadas e as 
+avaliações. 
+Q4 - Os prazos previstos para a divulgação/entrega das notas e frequência 
+foram cumpridos. 
+Q5 - Os docentes/tutores e/ou preceptores apresentaram didática e 
+competência 
+técnica 
+adequadas 
+nas 
+aulas/atividades/serviço 
+(organização, domínio de conteúdo, uso de recursos/TICs). 
+Q6 - Os docentes/tutores e/ou preceptores foram assíduos e pontuais nas 
+aulas, atividades e/ou serviço. 
+Q7 - Os docentes/tutores e/ou preceptores estiveram disponíveis, dentro 
+do horário de trabalho na UFMS, para atendimento aos estudantes. 
+Q8 - Os docentes/tutores e/ou preceptores tiveram bom relacionamento 
+com os estudantes, considerando ética, respeito e cordialidade. 
+ 
+Neste bloco de questões, sobre as disciplinas e professores, todos os itens foram bem 
+avaliados pelos estudantes.  
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 45
+08/03/2023
+N° 8001
+Pg. 169
+
+===== PAGINA 46 =====
+45 
+ 
+ 
+Tabela 31 - Avaliação dos professores quanto ao seu próprio desempenho nas disciplinas 
+ministradas 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,86 
+85,71 
+14,29 
+0,00 
+0,00 
+0,00 
+0,00 
+Q2 
+4,86 
+86,36 
+13,64 
+0,00 
+0,00 
+0,00 
+0,00 
+Q3 
+4,29 
+47,62 
+33,33 
+19,05 
+0,00 
+0,00 
+0,00 
+Q4 
+4,86 
+86,36 
+13,64 
+0,00 
+0,00 
+0,00 
+0,00 
+Q5 
+4,98 
+97,67 
+2,33 
+0,00 
+0,00 
+0,00 
+0,00 
+Q6 
+4,84 
+83,72 
+16,28 
+0,00 
+0,00 
+0,00 
+0,00 
+Q7 
+4,91 
+90,70 
+9,30 
+0,00 
+0,00 
+0,00 
+0,00 
+Q8 
+4,93 
+95,35 
+2,33 
+2,33 
+0,00 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - O Plano de Ensino (ementa, programação, avaliações, bibliografia) foi 
+apresentado e cumprido adequadamente. 
+Q2 - Os prazos previstos para a divulgação/entrega das notas e 
+lançamento das frequências foram cumpridos. 
+Q3 - Apresentei didática e competência técnica adequada (organização, 
+domínio de conteúdo, uso de recursos/atividades/TICs) na condução das 
+aulas/atividades. 
+Q4 - Fui assíduo e pontual nas aulas/atividades propostas. 
+Q5 - Tive disponibilidade suficiente, dentro do horário de trabalho na 
+UFMS, para atendimento aos estudantes. 
+Q6 - Tive bom relacionamento com os estudantes, considerando ética, 
+respeito e cordialidade. 
+ 
+A avaliação dos professores quanto ao seu próprio desempenho nas disciplinas foi bem 
+avaliadas em todos os itens que compõem este bloco de questões, sinalizando ter sido bem auto 
+avaliada a apresentação didática e profissionalismo dos docentes.   
+ 
+ 
+4.2.1.3 Questão aberta (estudantes): Disciplinas e desempenho do professor nas disciplinas 
+ 
+ 
+Nas questões abertas, quanto ao desempenho docente nas disciplinas, os estudantes 
+teceram comentários destacando a competência profissional dos docentes do curso. Alguns deles 
+relatam as suas opiniões pessoais, apesar dos elogios. 
+ 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 46
+08/03/2023
+N° 8001
+Pg. 170
+
+===== PAGINA 47 =====
+46 
+ 
+4.2.1.4 Desempenho estudantil 
+ 
+A seguir são apresentados os resultados da avaliação acerca do desempenho estudantil. 
+ 
+Tabela 112 - Avaliação dos Estudantes quando ao próprio desempenho nas disciplinas 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,10 
+50,21 
+17,43 
+25,73 
+3,73 
+2,49 
+0,41 
+Q2 
+4,35 
+59,48 
+17,24 
+12,07 
+6,90 
+0,00 
+4,31 
+Q3 
+4,09 
+50,00 
+22,41 
+13,79 
+13,79 
+0,00 
+0,00 
+Q4 
+4,24 
+58,82 
+16,53 
+15,69 
+4,20 
+3,64 
+1,12 
+Q5 
+4,06 
+45,10 
+29,41 
+12,32 
+10,64 
+1,68 
+0,84 
+Q6 
+4,16 
+52,70 
+19,09 
+16,60 
+4,56 
+3,73 
+3,32 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Fui atento e participativo nas aulas/atividades, e me dediquei aos 
+estudos. 
+Q2 - Fui assíduo e pontual (frequência e permanência) nas 
+aulas/atividades. 
+Q3 - Assimilei adequadamente os conteúdos abordados. 
+Q4 - Tive iniciativa de contato com o docente e/ou tutor em caso de 
+dúvidas ou dificuldades nas aulas/atividades. 
+Q5 -Tive bom relacionamento com o docente e/ou tutor, considerando 
+ética, respeito e cordialidade. 
+ 
+Em 2022, a maioria dos estudantes respondentes ao avaliarem o seu próprio desempenho 
+nas disciplinas (participação e pontualidade nas aulas, aprendizagem, iniciativa de contato e bom 
+relacionamento com o docente), concordam com todos os itens deste bloco de questões. 
+ 
+Tabela 123 - Avaliação do desempenho estudantil quanto às demais atividades acadêmicas 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+3,69 
+36,11 
+11,11 
+38,89 
+5,56 
+5,56 
+2,78 
+Q2 
+3,89 
+38,89 
+22,22 
+27,78 
+2,78 
+5,56 
+2,78 
+Q3 
+3,22 
+19,44 
+16,67 
+30,56 
+8,33 
+13,89 
+11,11 
+Q4 
+4,58 
+69,44 
+19,44 
+11,11 
+0,00 
+0,00 
+0,00 
+Q5 
+4,19 
+52,78 
+25,00 
+16,67 
+0,00 
+5,56 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Busco participar de atividades (eventos, projetos, oficinas e/ou 
+grupos de estudo) relacionadas à área do meu curso, na UFMS ou 
+externamente. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 47
+08/03/2023
+N° 8001
+Pg. 171
+
+===== PAGINA 48 =====
+47 
+ 
+Q2 - Tenho habilidade/conhecimento para utilizar as Tecnologias de 
+Informação e Comunicação (TICs). 
+Q3 - Contribuo para o desenvolvimento do curso por meio de participação 
+ativa nas aulas/atividades, publicações científicas, pedidos de patentes, 
+organização de eventos entre outros. 
+Q4 - Tenho postura ética nas aulas/atividades (respeito à coletividade, 
+observância às normas internas e externas, e relacionamento com 
+docentes, colegas e pacientes/pessoas atendidas, se for o caso). 
+Q5 - Acesso com frequência adequada meu e-mail institucional e os canais 
+oficiais de comunicação para obter informações sobre a UFMS. 
+ 
+Nas questões relacionadas ao desempenho estudantil quanto às demais atividades 
+acadêmicas, os estudantes concordam que precisam melhorar sua participação em atividades da 
+área (Q1), o conhecimento para utilizar as Tecnologias de Informação e Comunicação (Q2) e 
+contribuição para desenvolvimento do curso (Q3).   
+ 
+Tabela 34 – Avaliação do desempenho dos Estudantes, pelos professores 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+3,88 
+32,56 
+27,91 
+34,88 
+4,65 
+0,00 
+0,00 
+Q2 
+3,81 
+25,58 
+34,88 
+34,88 
+4,65 
+0,00 
+0,00 
+Q3 
+3,77 
+32,56 
+32,56 
+23,26 
+2,33 
+9,30 
+0,00 
+Q4 
+4,28 
+37,21 
+53,49 
+9,30 
+0,00 
+0,00 
+0,00 
+Q5 
+3,98 
+20,93 
+60,47 
+13,95 
+4,65 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Os estudantes foram atentos e participativos nas aulas/atividades. 
+Q2 - Os estudantes foram assíduos e pontuais (frequência e permanência) 
+nas aulas/atividades. 
+Q3 - Os estudantes tiveram iniciativa de entrar em contato comigo em 
+caso de dúvidas ou dificuldades nas aulas/atividades. 
+Q4 - Os estudantes mostraram postura ética (respeito à coletividade, 
+observância às normas internas e externas, relacionamento comigo e com 
+os colegas nas aulas/atividades e no serviço (quando existir). 
+Q5 - Os estudantes assimilaram adequadamente os conteúdos 
+abordados. 
+ 
+Neste grupo de questões, foram feitas perguntas/afirmações análogas aos itens perguntados 
+para os docentes. Apesar da maioria das médias estarem entre 3 e 4, a frequência das respostas, 
+predominantemente, concordaram com as afirmações das questões. Assim, podemos concluir que 
+na avaliação dos docentes, os estudantes tiveram um desempenho positivo. 
+ 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 48
+08/03/2023
+N° 8001
+Pg. 172
+
+===== PAGINA 49 =====
+48 
+ 
+4.2.1.5  Infraestrutura Física  
+ 
+Nesta seção, foram avaliados, pelos estudantes, itens referentes à infraestrutura do curso, 
+que trata de questões específicas para um bom funcionamento das atividades do curso. 
+ 
+ 
+Tabela 135 - Avaliação da Infraestrutura do curso 
+Item 
+Média 
+5(%) 
+4(%) 
+3(%) 
+2(%) 
+1(%) 
+NA(%) 
+Laboratórios de Informática 
+4,60 
+69,44 16,67 11,11 
+0,00 
+0,00 
+2,78 
+Acesso à internet no Câmpus 
+3,89 
+47,22 22,22 13,89 
+5,56 11,11 
+0,00 
+Ambiente Virtual de Aprendizagem 
+(AVA/UFMS)** 
+4,28 
+55,56 27,78 11,11 
+0,00 
+5,56 
+0,00 
+Laboratórios, setores e ambientes para 
+atividades práticas 
+(aulas/atividades/serviços) 
+4,50 
+61,11 13,89 11,11 
+2,78 
+0,00 
+11,11 
+Biblioteca 
+4,72 
+80,56 11,11 
+8,33 
+0,00 
+0,00 
+0,00 
+Acervo físico e/ou virtual 
+4,48 
+63,89 13,89 
+8,33 
+5,56 
+0,00 
+8,33 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+ 
+De acordo com as respostas dos itens referentes à infraestrutura do curso, o acesso à 
+internet no Câmpus obteve menor média. Ressalta-se que este item também foi citado nas questões 
+abertas, em sugestões de melhorias 
+ 
+4.2.1.6 Questão aberta geral 
+ 
+Quanto às questões abertas, houveram sugestões e elogios: 
+ 
+Sugestões: melhorar a iluminação do estacionamento, principalmente no local reservado 
+para as motos; incentivar uma cultura de silêncio dentro do espaço da Biblioteca; acrescentar 
+trocador de bebê nos banheiros próximos às salas de aula; cadeiras mais confortáveis nas salas de 
+aula; mapa do Câmpus na entrada do prédio principal; construção de uma quadra poliesportiva 
+coberta; melhoria da internet. 
+Pontos positivos: elogios aosà seƌvidoƌesà eà taŵďĠŵà aoà aĐolhiŵeŶtoà daàuŶiveƌsidade:àà͞ áà
+UFMS é muito aĐolhedoƌa,àosàpƌofessoƌes,àaàĐooƌdeŶaçĆoàeàaàeƋuipeàtĠĐŶiĐaàsĆoàŵagŶífiĐas!!͟ . 
+ 
+4.2.2 Gestão do curso e os processos de avaliação interna e externa  
+ 
+ 
+4.2.2.1 Avaliação interna: Plano de ação do curso 
+ 
+Seguem as considerações da Coordenação após a análise do relatório enviado pela CSA. 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 49
+08/03/2023
+N° 8001
+Pg. 173
+
+===== PAGINA 50 =====
+49 
+ 
+Quadro 7 - Ações propostas pela coordenação para sanar as Fragilidades apontadas em 2021 e sua 
+situação atual. 
+Segmentos 
+Avaliação como 
+oportunidade de melhoria 
+Ações Propostas 
+Responsabilidade 
+Situação 
+atual 
+da 
+ação 
+ 
+Eixo: Desempenho Estudantil na Disciplina  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Docente da 
+Graduação 
+Participação e atenção nas 
+aulas  
+Adotar 
+novas 
+metodologias para que 
+os estudantes participem 
+de forma atenta às aulas 
+   
+ Coordenação 
+ 
+ Em andamento 
+Assiduidade e pontualidade 
+(frequência e permanência) 
+nas aulas/atividades 
+Considera-se 
+responsabilidade 
+dos 
+estudantes 
+ 
+Coordenação 
+ 
+Realizada 
+Iniciativa 
+de 
+entrar 
+em 
+contato com o professor em 
+caso 
+de 
+dúvidas 
+ou 
+dificuldades 
+nas 
+aulas/atividades. 
+Incentivo à prática de 
+tirar 
+dúvidas 
+quando 
+necessário, 
+seja 
+presencial ou não  
+ 
+Coordenação 
+ 
+Em andamento 
+Postura ética (respeito à 
+coletividade, observância às 
+normas internas e externas, 
+relacionamento 
+com 
+professor e com os colegas 
+nas aulas/atividades) 
+Dialogar e debater sobre 
+o tema em sala de aula 
+ 
+Coordenação 
+ 
+Realizada 
+Assimilaram adequadamente 
+os conteúdos abordados.  
+Adoção de novas 
+metodologia, inovação 
+de critérios de 
+verificação de 
+aprendizagem, estímulo 
+ao estudo extraclasse 
+ 
+Coordenação 
+ 
+Em andamento 
+ 
+Participação em atividades 
+(eventos, projetos, oficinas 
+e/ou 
+grupos 
+de 
+estudo) 
+relacionadas à área do curso, 
+na UFMS ou externamente.  
+Manter as informações 
+sobre o curso atualizadas 
+na página do CPAR. 
+ 
+ 
+Direção e  
+Coordenação   
+ 
+Em andamento 
+ 
+ 
+ 
+Estudantes de  
+Graduação 
+Contribuição para o 
+desenvolvimento do curso 
+por meio de participação 
+ativa nas aulas/atividades, 
+publicações científicas, 
+pedidos de patentes, 
+organização de eventos entre 
+outros 
+Apesar do item 
+apontado ser de 
+responsabilidade dos 
+estudantes, buscar uma 
+maneira de melhorar a 
+comunicação deles com 
+o corpo docente e 
+UFMS. 
+ 
+ 
+ 
+Coordenação 
+Realizada 
+ 
+Habilidade e conhecimento 
+para utilizar as Tecnologias 
+de Informação e 
+Comunicação (TICs)  
+Prever 
+cursos 
+de 
+capacitação do uso e das 
+possibilidades de uso das 
+Tecnologias 
+de 
+Informação 
+e 
+Comunicação (TICs) 
+ 
+ 
+Direção e Coordenação 
+ 
+ 
+Encaminhada 
+Fonte: Coordenação de curso. 
+ 
+A partir da apresentação dos dados relativos aos atendimentos psicológicos e sociais dos 
+alunos do curso de Matemática, foram planejadas e realizadas ações (oficinas/grupos) envolvendo 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 50
+08/03/2023
+N° 8001
+Pg. 174
+
+===== PAGINA 51 =====
+50 
+ 
+todos os alunos do curso, com o tema "Ser universitário". O intuito desta mobilização foi aprofundar 
+a reflexão sobre o ser universitário na perspectiva do estudante de matemática. Os resultados 
+obtidos neste trabalho, foram apresentados pela psicóloga e pela assistente social do Câmpus aos 
+professores do curso, com o objetivo de planejar ações para 2023 que favoreçam a permanência 
+dos estudantes no curso. 
+  
+No ano de 2022, a coordenação realizou reuniões didáticas com todos os professores 
+que ministram aulas no curso, com o propósito de discutir assuntos relacionados aos impactos da 
+mudança do Projeto Pedagógico, evasão, consequências da pandemia e estratégias que contribuam 
+para melhorar o desempenho dos estudantes. 
+A seguir estão apresentadas as fragilidades ou oportunidades de melhorias apontadas na 
+autoavaliação institucional de 2022 e as ações propostas de acordo com a Coordenação de curso, 
+considerando: maior percentual em (sem contar as respostas NS/NSA) escores 1 + 2 = Fragilidade, 
+escore 3 = Oportunidade de melhoria e escores 4 + 5 = Bem avaliado. 
+ 
+Quadro 8 - Fragilidades (F) e oportunidades de melhoria (O) apontadas por segmento no ano de 
+2022 e ações propostas para saná-las. 
+ 
+ 
+Segmentos* 
+Média 
+Tipo 
+Ações Propostas  
+Eixo - Avaliação da Coordenação 
+Divulguei informações e documentos da UFMS e do Curso, 
+relacionados a seu funcionamento, como, por exemplo: 
+Plano de Desenvolvimento Institucional da UFMS (PDI), 
+integrado ao Projeto Pedagógico Institucional (PPI), Plano de 
+Desenvolvimento da Unidade (PDU), Regulamentos e 
+Projeto Pedagógico 
+CG 
+3,0 
+O 
+Envio de e-mails informativos. 
+Manter a página do Curso, na página do CPAR, 
+atualizada com informações sobre o Projeto 
+Pedagógico do Curso, informações sobre 
+projetos de pesquisa, ensino e extensão. 
+Fortalecer a comunicação com os discentes por 
+meio de e-mails e mensagens por Whatsapp. 
+Propus melhorias no curso a partir dos resultados de 
+avaliação institucional (autoavaliação e avaliações externas).
+CG 
+2,0 
+F 
+Promover reuniões periódicas com os docentes 
+do curso para analisar e propor melhorias nos 
+itens apontados pelas avaliações.  Realizar 
+levantamentos do perfil dos discentes e propor 
+projetos de integração entre os discentes 
+Eixo - Desempenho estudantil 
+Busco participar de atividades (eventos, projetos, oficinas 
+e/ou grupos de estudo) relacionadas à área do meu curso, 
+na UFMS ou externamente. 
+EG 
+3,69 
+O 
+Informar constantemente os acadêmicos sobre 
+eventos da área. Incentivar a participação em 
+atividades relacionadas à área do curso. 
+Incentivar os docentes a proporem projetos de 
+pesquisa para realização de iniciação científica. 
+Propor rodas de conversa sobre áreas de 
+estudo e pesquisa. 
+Tenho 
+habilidade/conhecimento 
+para 
+utilizar 
+as 
+Tecnologias de Informação e Comunicação (TICs). 
+EG 
+3,89 
+O 
+Incentivar os discentes a conhecerem as TICs 
+por meio de aulas dinâmicas, nas quais podem 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 51
+08/03/2023
+N° 8001
+Pg. 175
+
+===== PAGINA 52 =====
+51 
+ 
+ser desenvolvidas no laboratório de 
+informática. 
+Contribuo para o desenvolvimento do curso por meio de 
+participação 
+ativa 
+nas 
+aulas/atividades, 
+publicações 
+científicas, pedidos de patentes, organização de eventos 
+entre outros. 
+EG 
+3,22 
+O 
+Incentivar o envolvimento dos acadêmicos em 
+projetos, eventos e atividades de 
+representação. 
+Os estudantes foram atentos e participativos nas 
+aulas/atividades. 
+DO 
+3,88 
+O 
+Implementar novas metodologias de ensino de 
+aprendizado mais dinâmico, como Sala de aula 
+invertida e Método 300. Estabelecer relações 
+entre os conteúdos ensinados e o cotidiano 
+Os estudantes foram assíduos e pontuais (frequência e 
+permanência) nas aulas/atividades. 
+DO 
+3,81 
+O 
+Dialogar sobre a importância de participação 
+nas aulas para a aprendizagem, a disciplina e o 
+compromisso com o curso. 
+Os estudantes tiveram iniciativa de entrar em contato 
+comigo em caso de dúvidas ou dificuldades nas 
+aulas/atividades. 
+DO 
+3,77 
+O 
+Incentivar os estudantes a procurarem os 
+docentes para sanar dúvidas na sala de aula, na 
+sala do professor ou usando outros meios de 
+comunicação 
+Os estudantes assimilaram adequadamente os conteúdos 
+abordados. 
+DO 
+3,98 
+O 
+Propor novas metodologias quando 
+identificadas dificuldades no aprendizado de 
+determinados conteúdos 
+Eixo - Infraestrutura Física 
+Acesso à internet no Câmpus 
+EG 
+3,89 
+O 
+Encaminhar para a direção.  
+* Estudantes de graduação (EG), de grad. EAD (GEAD), professores (Do), coordenadores de graduação (CG). 
+Fonte: Coordenação de curso (ações propostas). 
+ 
+4.2.2.2 Avaliações Externas  
+ 
+O Curso de Matemática não passou por avaliação externa pelo MEC/INEP em 2022. Também 
+não há previsão de visita in loco. A próxima participação no ENADE do curso será em 2024. 
+De acordo com resultados da avaliação atual, a comunidade do curso percebeu as 
+implementações feitas? Se não, por quê? 
+ Em 2022, a maioria das questões apontadas como oportunidade de melhorias foram sobre 
+o desempenho estudantil, o mesmo eixo com mais fragilidade em 2021.  Relacionamos este 
+acontecimento ao fato de que a comunidade do curso sentiu as consequências da pandemia e do 
+ensino remoto emergencial, apesar dos esforços de todos os envolvidos.   
+ 
+4.2.2.3 Atuação do Colegiado e NDE 
+ 
+O Colegiado de Curso do Curso de Matemática realizou reuniões mensais no ano de 2022 
+para deliberar sobre as pautas propostas.  
+  
+O Núcleo Docente Estruturante cumpriu seu papel mantendo um calendário de 
+reuniões para discutirem as mudanças do Projeto Pedagógico, alterado em 2022.  
+ 
+4.2.2.4 Corpo Docente  
+ 
+Os docentes do curso cumpriram com suas atividades de ensino, como ministrar e preparar 
+aulas, bem como atendimento aos alunos em horários estabelecidos no Plano de Atividade 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 52
+08/03/2023
+N° 8001
+Pg. 176
+
+===== PAGINA 53 =====
+52 
+ 
+Docentes. Também desenvolvem atividades de pesquisa, extensão e inovação, a maioria com 
+projetos aprovados pelas Pró-reitorias competentes. 
+Todos os docentes estiveram envolvidos em atividades administrativas e de representação. 
+4.3 AVALIAÇÃO DOS CURSOS DE PSICOLOGIA 
+ 
+Identificação do curso 
+ Nome do curso: PSICOLOGIA - BACHARELADO (Código E-mec: 52141) 
+ Título acadêmico: Bacharel 
+ Modalidade: Presencial 
+ Turno: Vespertino, Noturno, Sábado pela manhã e sábado à tarde  
+ Duração (UFMS): mínimo de 10 semestres e máximo de 15 semestres   
+ Implantação: 2001 
+ Autorização: UFMS - ATO DE RECREDENCIAMENTO: Portaria MEC nº 319, de 15 de abril de 
+2013, publicado no D.O.U. nº 73, de 11/04/2013 
+ Reconhecimento: Portaria SESU/MEC n° 1.528, de 14-09-2009, D.O.U n° 197, de 15-10-2009 
+ Renovação: Portaria – SERES/MEC n° 334, de 7/4/2021, D.O.U n° 66, de 9/7/2021. 
+ FORMAÇÃO DE PSICÓLOGO, DE ACORDO COM A RESOLUÇÃO CNE N° 8/2004 
+ Carga horária para integralização: 4.000 horas 
+ 
+O curso de Bacharel em Psicologia da Universidade Federal de Mato Grosso do Sul (UFMS) 
+em Paranaíba-MS foi criado em 2001. As atividades acadêmicas, antes realizadas em escolas 
+cedidas, passaram a ocorrer em instalações próprias a partir de 2007. O perfil do egresso do curso 
+de Psicologia inclui uma formação científica, ética, política, generalista, humanista, crítica, reflexiva, 
+democrática e laica, embasada nos Direitos Humanos.  
+Para mais informações, acesse: https://cpar.ufms.br/graduacao/psicologia-2/ . 
+ 
+4.3.1 Percepção da comunidade universitária 
+ 
+4.3.1.1 Coordenação 
+ 
+A seguir são apresentados os resultados da avaliação acerca da coordenação de curso. 
+ 
+Tabela 146 - Avaliação da coordenação pelo coordenador (autoavaliação). 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/
+NSA 
+Q1 
+4,00 
+0,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q2 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q3 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q4 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q5 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q6 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 53
+08/03/2023
+N° 8001
+Pg. 177
+
+===== PAGINA 54 =====
+53 
+ 
+Q1 -Divulguei informações e documentos da UFMS e do Curso, relacionados a seu 
+funcionamento, como, por exemplo: Plano de Desenvolvimento Institucional da 
+UFMS (PDI), integrado ao Projeto Pedagógico Institucional (PPI), Plano de 
+Desenvolvimento da Unidade (PDU), Regulamentos e Projeto Pedagógico. 
+Q2 - Divulguei oportunidades para participação dos estudantes em programas de 
+ensino (monitoria, ligas acadêmicas, grupos de estudo), pesquisa (editais, iniciação 
+científica), extensão, internacionalização, empreendedorismo, inovação, cultura, 
+esporte (editais, projetos, eventos/ações) e de assistência ao estudante (serviços, 
+atendimentos, auxílios). 
+Q3 - Propus melhorias no curso a partir dos resultados de avaliação institucional 
+(autoavaliação e avaliações externas). 
+Q4 - Desempenhei adequadamente suas funções de gestão, e esteve disponível no 
+horário de atendimento da UFMS. 
+Q5 - O Colegiado de Curso desempenhou adequadamente suas funções. 
+Q6 - O Núcleo Docente Estruturante (NDE), ou Núcleo Docente Assistencial 
+Estruturante (NDAE) quando curso de residência, desempenhou adequadamente 
+suas funções. 
+ 
+A avaliação da Coordenação pelo coordenador (Tabela 36) foi considerada satisfatória, com 
+médias 4 e, em sua maioria, 5, indicando os itens como pontos fortes.  
+ 
+ 
+Tabela 37 - Avaliação da coordenação pelos estudantes. 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR
+/NSA 
+Q1 
+4,54 
+61,43 
+10,00 
+11,43 
+0,00 
+1,43 
+15,71 
+Q2 
+4,54 
+67,14 
+12,86 
+8,57 
+4,29 
+0,00 
+7,14 
+Q3 
+4,75 
+72,86 
+14,29 
+4,29 
+0,00 
+0,00 
+8,57 
+Q4 
+4,50 
+65,71 
+14,29 
+5,71 
+2,86 
+2,86 
+8,57 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - A Coordenação divulgou informações e documentos da UFMS e do Curso 
+relacionados a seu funcionamento, por exemplo, Plano de Desenvolvimento 
+Institucional da UFMS (PDI) integrado ao Projeto Pedagógico Institucional (PPI), Plano 
+de Desenvolvimento da Unidade (PDU), Regulamentos e Projeto Pedagógico. 
+Q2 - A Coordenação divulgou oportunidades para participação dos estudantes em 
+programas de ensino (monitoria, ligas acadêmicas, grupos de estudo), pesquisa 
+(editais, iniciação científica), extensão, internacionalização, empreendedorismo, 
+inovação, cultura, esporte (editais, projetos, eventos/ações) e de assistência ao 
+estudante (serviços, atendimentos, auxílios). 
+Q3 - A Coordenação esteve disponível, no horário da UFMS, para atendimento aos 
+estudantes. 
+Q4 - Foram oferecidas oportunidades aos estudantes para atuarem como 
+representantes em Órgãos Colegiados, pela entidade de representação estudantil 
+(DCE). 
+ 
+A avaliação da Coordenação pelos estudantes (Tabela 37) também se mostrou satisfatória, 
+com médias consideradas pontos fortes (4). Observa-se que a percepção dos estudantes se 
+assemelha a percepção do próprio coordenador em sua avaliação, ambos apontando para índices 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 54
+08/03/2023
+N° 8001
+Pg. 178
+
+===== PAGINA 55 =====
+54 
+ 
+altos na avaliação. A coerência entre os dois indicadores é fator importante para uma avaliação o 
+mais exato possível da coordenação. 
+ 
+ 
+4.3.1.2 Avaliação das Disciplinas e desempenho dos professores  
+A seguir são apresentados os resultados da avaliação acerca de disciplinas e professores 
+ 
+Tabela 38 - Avaliação das disciplinas e professores pelos Estudantes 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+Q1 
+4,58 
+68,33 
+21,67 
+2,50 
+3,75 
+0,83 
+Q2 
+Q2 
+4,71 
+81,25 
+9,17 
+4,17 
+0,83 
+2,08 
+Q3 
+Q3 
+4,74 
+78,33 
+12,08 
+4,17 
+0,83 
+0,42 
+Q4 
+Q4 
+4,77 
+80,00 
+9,17 
+1,25 
+1,67 
+1,25 
+Q5 
+Q5 
+4,60 
+76,25 
+10,42 
+5,83 
+4,17 
+1,25 
+Q6 
+Q6 
+4,73 
+78,75 
+14,58 
+3,33 
+1,25 
+0,42 
+Q7 
+Q7 
+4,74 
+77,92 
+14,17 
+1,67 
+1,25 
+0,83 
+Q8 
+Q8 
+4,84 
+90,83 
+5,00 
+2,08 
+1,25 
+0,83 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Os Planos ou Programas de Ensino (ementa, programação, 
+avaliações, bibliografias) foram apresentados no início das aulas, 
+atividades e/ou serviço e foram cumpridos adequadamente. 
+Q2 - As bibliografias indicadas estavam disponíveis na Biblioteca física 
+e/ou virtual da UFMS. 
+Q3 - Houve coerência entre os conteúdos/habilidades abordadas e as 
+avaliações. 
+Q4 - Os prazos previstos para a divulgação/entrega das notas e frequência 
+foram cumpridos. 
+Q5 - Os docentes/tutores e/ou preceptores apresentaram didática e 
+competência 
+técnica 
+adequadas 
+nas 
+aulas/atividades/serviço 
+(organização, domínio de conteúdo, uso de recursos/TICs). 
+Q6 - Os docentes/tutores e/ou preceptores foram assíduos e pontuais nas 
+aulas, atividades e/ou serviço. 
+Q7 - Os docentes/tutores e/ou preceptores estiveram disponíveis, dentro 
+do horário de trabalho na UFMS, para atendimento aos estudantes. 
+Q8 - Os docentes/tutores e/ou preceptores tiveram bom relacionamento 
+com os estudantes, considerando ética, respeito e cordialidade. 
+ 
+A Tabela 38 apresenta a avaliação das disciplinas e professores pelos estudantes. Neste item 
+também se observou uma avaliação bastante satisfatória, com resultados médios acima de 4. A 
+questão com avaliação mais alta foi a que trata do relacionamento com os estudantes (média = 
+4,84), e a questão com avaliação mais baixa foi a que trata da apresentação dos planos de ensino 
+no início das aulas e o cumprimento dos mesmos (média = 4,58), ressaltando que, mesmo a questão 
+com menor índice, se encontra também em uma avaliação considerada satisfatória. 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 55
+08/03/2023
+N° 8001
+Pg. 179
+
+===== PAGINA 56 =====
+55 
+ 
+ 
+ 
+ 
+Tabela 3915 - Avaliação dos professores quanto ao seu próprio desempenho nas disciplinas 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,94 
+88,57 
+5,71 
+0,00 
+0,00 
+0,00 
+5,71 
+Q2 
+5,00 
+82,86 
+0,00 
+0,00 
+0,00 
+0,00 
+17,14 
+Q3 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Q4 
+4,89 
+88,57 
+11,43 
+0,00 
+0,00 
+0,00 
+0,00 
+Q5 
+4,74 
+74,29 
+25,71 
+0,00 
+0,00 
+0,00 
+0,00 
+Q6 
+5,00 
+100,00 
+0,00 
+0,00 
+0,00 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - O Plano de Ensino (ementa, programação, avaliações, bibliografia) foi 
+apresentado e cumprido adequadamente. 
+Q2 - Os prazos previstos para a divulgação/entrega das notas e lançamento 
+das frequências foram cumpridos. 
+Q3 - Apresentei didática e competência técnica adequada (organização, 
+domínio de conteúdo, uso de recursos/atividades/TICs) na condução das 
+aulas/atividades. 
+Q4 - Fui assíduo e pontual nas aulas/atividades propostas. 
+Q5 - Tive disponibilidade suficiente, dentro do horário de trabalho na UFMS, 
+para atendimento aos estudantes. 
+Q6 - Tive bom relacionamento com os estudantes, considerando ética, 
+respeito e cordialidade. 
+ 
+Com relação a avaliação dos professores sobre seu próprio desempenho (Tabela 39), os 
+resultados encontrados também indicam que se trata de pontos fortes para a avaliação. Dos 6 itens, 
+5 atingiram o índice máximo, e os demais obtiveram resultados acima de 4. 
+ 
+4.3.1.3  Questão aberta (estudantes): Disciplinas e desempenho do professor nas disciplinas 
+ 
+Nas questões abertas a respeito do desempenho docente nas disciplinas, os estudantes 
+redigiram comentários positivos, em sua maioria, destacando a competência profissional dos 
+docentes do curso. Os comentários negativos estavam relacionados a professores substitutos, que 
+ministraram aulas online ou em carga horária acumulada. 
+Pontos positivos: Didática dos docentes, amplo conhecimento do conteúdo da disciplina, 
+bom relacionamento com os alunos. 
+Pontos negativos: Dificuldades com prazos para entrega de atividades e retorno de e-
+mails/dúvidas; dificuldades com aulas online e carga horária acumulada. 
+Sugestões / Outros: As sugestões apontadas referem-se não aos docentes, mas ao Serviço-
+escola, com sugestões de reposição de material, liberação de salas e conserto da geladeira. 
+ 
+4.3.1.4 Avaliação do Desempenho estudantil 
+ 
+A seguir são apresentados os resultados da avaliação acerca do desempenho estudantil. 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 56
+08/03/2023
+N° 8001
+Pg. 180
+
+===== PAGINA 57 =====
+56 
+ 
+ 
+ 
+ 
+Tabela 40 – Avaliação dos Estudantes quando ao próprio desempenho nas disciplinas 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,18 
+48,33 
+28,53 
+16,45 
+4,37 
+1,80 
+4,18 
+Q2 
+4,48 
+59,64 
+31,36 
+5,66 
+2,57 
+0,26 
+4,48 
+Q3 
+4,19 
+48,84 
+28,79 
+15,94 
+3,34 
+2,31 
+4,19 
+Q4 
+4,15 
+58,61 
+14,14 
+9,51 
+8,48 
+5,91 
+4,15 
+Q5 
+4,87 
+92,54 
+3,60 
+1,03 
+1,54 
+0,77 
+4,87 
+Q6 
+4,18 
+48,33 
+28,53 
+16,45 
+4,37 
+1,80 
+4,18 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Fui atento e participativo nas aulas/atividades, e me dediquei aos 
+estudos. 
+Q2 - Fui assíduo e pontual (frequência e permanência) nas 
+aulas/atividades. 
+Q3 - Assimilei adequadamente os conteúdos abordados. 
+Q4 - Tive iniciativa de contato com o docente e/ou tutor em caso de 
+dúvidas ou dificuldades nas aulas/atividades. 
+Q5 -Tive bom relacionamento com o docente e/ou tutor, considerando 
+ética, respeito e cordialidade. 
+ 
+Na Tabela 40, observa-se dos estudantes sobre seu próprio desempenho nas disciplinas. Os 
+resultados ficaram acima de 4, sendo que o destacasse a questão a respeito do relacionamento com 
+o docente (média = 4,87), o que está de acordo com os resultados da tabela 38, apresentada 
+anteriormente.   
+ 
+Tabela 161 - Avaliação do desempenho estudantil quanto às demais atividades acadêmicas 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+3,70 
+34,29 
+24,29 
+25,71 
+8,57 
+7,14 
+0,00 
+Q2 
+4,06 
+40,00 
+28,57 
+20,00 
+2,86 
+2,86 
+5,71 
+Q3 
+3,85 
+42,86 
+15,71 
+24,29 
+10,00 
+4,29 
+2,86 
+Q4 
+4,81 
+88,57 
+4,29 
+7,14 
+0,00 
+0,00 
+0,00 
+Q5 
+4,64 
+75,71 
+14,29 
+8,57 
+1,43 
+0,00 
+0,00 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Busco participar de atividades (eventos, projetos, oficinas e/ou 
+grupos de estudo) relacionadas à área do meu curso, na UFMS ou 
+externamente. 
+Q2 - Tenho habilidade/conhecimento para utilizar as Tecnologias de 
+Informação e Comunicação (TICs). 
+Q3 - Contribuo para o desenvolvimento do curso por meio de participação 
+ativa nas aulas/atividades, publicações científicas, pedidos de patentes, 
+organização de eventos entre outros. 
+Q4 - Tenho postura ética nas aulas/atividades (respeito à coletividade, 
+observância às normas internas e externas, e relacionamento com 
+docentes, colegas e pacientes/pessoas atendidas, se for o caso). 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 57
+08/03/2023
+N° 8001
+Pg. 181
+
+===== PAGINA 58 =====
+57 
+ 
+Q5 - Acesso com frequência adequada meu e-mail institucional e os canais 
+oficiais de comunicação para obter informações sobre a UFMS. 
+ 
+Com relação ao desempenho dos estudantes nas demais atividades acadêmicas, observa-se 
+um resultado médio acima de 4 em 3 itens. No entanto, 2 itens apresentam-se como oportunidades 
+de melhora. São eles: iniciativa dos estudantes para participar de atividades relacionadas a área do 
+curso (média = 3,70) e contribuição dos estudantes para o desenvolvimento do curso por meio da 
+participação em aulas/atividades, publicações, organização de eventos, e outros (média = 3,85). 
+Observa-se que se trata de quesitos que podem ser aperfeiçoados com ações específicas para 
+engajamento dos estudantes em atividades acadêmicas. 
+ 
+ 
+Tabela 42 - Avaliação do desempenho dos Estudantes, pelos professores 
+Item 
+Média 
+5 (%) 
+4 (%) 
+3 (%) 
+2(%) 
+1 (%) 
+NA/NQR/NSA 
+Q1 
+4,29 
+57,14 
+14,29 
+28,57 
+0,00 
+0,00 
+0,00 
+Q2 
+4,20 
+54,29 
+11,43 
+34,29 
+0,00 
+0,00 
+0,00 
+Q3 
+4,51 
+68,57 
+17,14 
+11,43 
+2,86 
+0,00 
+0,00 
+Q4 
+4,89 
+94,29 
+0,00 
+5,71 
+0,00 
+0,00 
+0,00 
+Q5 
+4,31 
+42,86 
+22,86 
+17,14 
+0,00 
+0,00 
+17,14 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+Q1 - Os estudantes foram atentos e participativos nas aulas/atividades. 
+Q2 - Os estudantes foram assíduos e pontuais (frequência e permanência) 
+nas aulas/atividades. 
+Q3 - Os estudantes tiveram iniciativa de entrar em contato comigo em 
+caso de dúvidas ou dificuldades nas aulas/atividades. 
+Q4 - Os estudantes mostraram postura ética (respeito à coletividade, 
+observância às normas internas e externas, relacionamento comigo e com 
+os colegas nas aulas/atividades e no serviço (quando existir). 
+Q5 - Os estudantes assimilaram adequadamente os conteúdos 
+abordados. 
+ 
+Quanto a avaliação de desempenho dos estudantes por parte dos professores, observa-se 
+um resultado médio acima de 4 em todos os itens questionados, sendo que o item com menor 
+média foi sobre a assiduidade e pontualidade dos estudantes nas aulas/atividades (média = 4,20). 
+ 
+ 
+4.3.1.5  Infraestrutura Física  
+ 
+Analisar nesta seção, os itens referentes à infraestrutura avaliados pelos estudantes do curso, observem 
+que trata de questões específicos para um bom funcionamento das atividades do curso. 
+ 
+ 
+ 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 58
+08/03/2023
+N° 8001
+Pg. 182
+
+===== PAGINA 59 =====
+58 
+ 
+ 
+Tabela 43 - Infraestrutura do curso 
+Item 
+Média 5(%) 
+4(%) 
+3(%) 
+2(%) 
+1(%) NA(%) 
+Laboratórios de Informática 
+4,75 
+70,00 18,57 
+0,00 
+1,43 
+0,00 
+10,00 
+Acesso à internet 
+4,35 
+57,14 24,29 11,43 
+5,71 
+0,00 
+1,43 
+Ambiente Virtual de Aprendizagem 
+(AVA/UFMS)** 
+4,61 
+70,00 20,00 
+7,14 
+1,43 
+0,00 
+1,43 
+Laboratórios, setores e ambientes para 
+atividades práticas 
+(aulas/atividades/serviços) 
+4,31 
+48,57 20,00 10,00 
+4,29 
+1,43 
+15,71 
+Biblioteca 
+4,74 
+80,00 12,86 
+4,29 
+1,43 
+0,00 
+1,43 
+Acervo físico e/ou virtual 
+4,47 
+64,29 20,00 
+8,57 
+2,86 
+1,43 
+2,86 
+Escala: 5 – concordo totalmente a 1 discordo totalmente; 
+NA – não se aplica, NQR – não quero responder – NSR – não sei responder; 
+ 
+Com relação a infraestrutura, os resultados também apontam para uma avaliação positiva, 
+sendo que as médias dos itens foram superiores a 4. A média mais alta foi com relação aos 
+laboratórios de informática (média = 4,75) e a mais baixa foi para o item laboratórios, setores e 
+ambientes para atividades práticas (média = 4,31). 
+ 
+4.3.2 Gestão do curso e os processos de avaliação interna e externa  
+ 
+4.3.2.1 Planejamento Estratégico 
+ 
+Seguem as considerações da Coordenação após a análise do relatório enviado pela CSA. 
+ 
+Quadro 9 - Ações propostas pela coordenação para sanar as Fragilidades apontadas em 2021 e sua 
+situação atual. 
+Fragilidade 
+Foi proposta alguma ação? 
+Qual e para quem? 
+Situação atual da ação: 
+encaminhada, realizada, 
+em andamento etc. 
+Ações para divulgação 
+das melhorias 
+Eixo – Atendimento aos Estudantes pelo coordenador – 2021/1 
+(Q003) – Existe 
+acompanhamento de 
+egressos. 
+Sim 
+Desenvolver uma linha direta entre 
+estudantes e curso de Psicologia para troca 
+de informações, desenvolvimento de cursos 
+de extensão, divulgar ações do curso. 
+Para Coordenador do curso 
+Em andamento  
+Rodas de conversa e de 
+forma verticalizada em 
+todas atividades do 
+curso. 
+Eixo – Avaliação do desempenho estudantil nas disciplinas pelos docentes – 2021/2 
+(Q001) – Os estudantes 
+foram atentos e 
+participativos nas 
+aulas/atividades. 
+Sim 
+Pesquisar sobre metodologias participativas 
+para inclusão dos acadêmicos 
+Para Docente de graduação 
+Em andamento (processo 
+contínuo) 
+Rodas de conversa e de 
+forma verticalizada em 
+todas atividades do 
+curso. 
+(Q004) – Os estudantes 
+mostraram postura ética 
+Sim 
+Em andamento (processo 
+contínuo) 
+Rodas de conversa e de 
+forma verticalizada em 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 59
+08/03/2023
+N° 8001
+Pg. 183
+
+===== PAGINA 60 =====
+59 
+ 
+(respeito e coletividades, 
+observância às normas 
+internas e externas, 
+relacionamento comigo 
+e com os colegas nas 
+aulas/atividades e no 
+serviço (quando existir). 
+Promover reflexão constante sobre postura 
+ética. 
+Para Docente de graduação 
+ 
+todas atividades do 
+curso. 
+(Q005) – Os estudantes 
+assimilaram 
+adequadamente os 
+conteúdos abordados. 
+Sim 
+Promover reflexão sobre didática e 
+melhorar o relacionamento entre o 
+professor e o estudante. 
+Para Docente de graduação 
+Em andamento (processo 
+contínuo) 
+Rodas de conversa e de 
+forma verticalizada em 
+todas atividades do 
+curso. 
+Eixo – Avaliação do desempenho estudantil nas disciplinas pelos estudantes (autoavaliação) – 2021/1 
+Questão (Q001) – Fui 
+atento e participativo 
+nas aulas/atividades 
+presenciais e/ou 
+remotas. 
+Sim 
+Incentivar o uso de metodologias 
+participativas e melhorar o relacionamento 
+entre o professor e o estudante. 
+Para Estudante de graduação 
+Em andamento (processo 
+contínuo) 
+Rodas de conversa e de 
+forma verticalizada em 
+todas atividades do 
+curso. 
+Fonte: Coordenação de curso 
+ 
+A seguir estão apresentadas as fragilidades ou oportunidades de melhorias apontadas na 
+autoavaliação institucional de 2022 e as ações propostas de acordo com a Coordenação de curso, 
+considerando: maior percentual em (sem contar as respostas NS/NSA) escores 1 + 2 = Fragilidade, 
+escore 3 = Oportunidade de melhoria e escores 4 + 5 = bem avaliado. 
+ 
+ 
+Quadro 10 - Fragilidades (F) e oportunidades de melhoria (O) apontadas por segmento no ano de 
+2022 e ações propostas para saná-las. 
+Respostas: 5- Concordo totalmente a 1- Discordo totalmente, NSA/NS- não se aplica /não sei. 
+  
+Segmentos* 
+Média 
+Tipo 
+Ações Propostas 
+Eixo - Avaliação do 
+desempenho estudantil 
+ 
+ 
+ 
+ 
+Q1 - Busco participar de 
+atividades (eventos, projetos, 
+oficinas 
+e/ou 
+grupos 
+de 
+estudo) relacionadas à área 
+do meu curso, na UFMS ou 
+externamente. 
+ 
+EG 
+3,70 
+O 
+Promover maior divulgação dos eventos, 
+projetos, oficinas e/ou grupos de estudos 
+realizados 
+na 
+UFMS 
+ou 
+externamente, 
+incentivando a participação dos estudantes. 
+ 
+Solicitar apoio aos docentes do curso na 
+realização da divulgação e incentivo à 
+participação. 
+ 
+Criar grupo de WhatsApp com líderes de turma 
+para ampliação do relacionamento com a 
+coordenação. 
+Q3 - 
+Contribuo para o 
+desenvolvimento do curso 
+por meio de participação 
+EG 
+3,85 
+O 
+Promover maior divulgação dos eventos, 
+projetos, oficinas e/ou grupos de estudos 
+realizados 
+na 
+UFMS 
+ou 
+externamente, 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 60
+08/03/2023
+N° 8001
+Pg. 184
+
+===== PAGINA 61 =====
+60 
+ 
+ativa nas aulas/atividades, 
+publicações 
+científicas, 
+pedidos 
+de 
+patentes, 
+organização de eventos entre 
+outros. 
+ 
+incentivando a participação dos estudantes. 
+ 
+Solicitar apoio aos docentes do curso na 
+realização da divulgação e incentivo à 
+participação. 
+ 
+Criar grupo de WhatsApp com líderes de turma 
+para ampliação do relacionamento com a 
+coordenação. 
+* Estudantes de graduação (EG), de grad. EAD (GEAD), professores (Do), coordenadores de graduação (CG). 
+Fonte: Coordenação de curso (ações propostas). 
+ 
+De acordo com resultados da avaliação atual, a comunidade do curso percebeu as 
+implementações feitas? Se não, por quê? 
+ 
+A comunidade do curso percebeu as implementações feitas, considerando os resultados 
+obtidos na avaliação atual, uma vez que os indicadores antes apontados como pontos de melhoria 
+e fragilidades aparecem agora como pontos positivos. 
+Tendo em vista a natureza das melhorias implementadas, estas são divulgadas em rodas de 
+conversa e de forma verticalizada em todas as ações docentes. 
+ 
+Como a coordenação utiliza os resultados da avaliação? 
+ 
+Os resultados obtidos são utilizados para implementar ações de melhorias junto ao curso, 
+com ações pontuais em parceria com os docentes do curso. 
+ 
+ 
+4.3.2.2 Avaliações Externas  
+ 
+O curso não passou por processo de avaliação em 2022, e não há previsão para tal no 
+momento. 
+De toda forma, em 2022 observou-se atender as demandas exigidas para a construção do 
+novo PPC, facilitando a organização do curso para uma futura avaliação. 
+ 
+4.3.2.3 Atuação do Colegiado e NDE 
+ 
+A atuação do Colegiado de curso e do NDE do Curso de Psicologia, pela Coordenação, foi 
+considerada satisfatória, com ampla participação e atuação ativa nas demandas em que foram 
+solicitados. O Colegiado de o NDE mostrou-se disponíveis e solícitos em atuar para o melhor 
+funcionamento do curso. 
+ 
+4.3.2.4 Corpo Docente  
+ 
+A Coordenação avaliou como satisfatória a atuação do corpo docente, e avaliou como 
+adequados os planos de atividades docentes cadastrados. Os planos são utilizados para identificar 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 61
+08/03/2023
+N° 8001
+Pg. 185
+
+===== PAGINA 62 =====
+61 
+ 
+possibilidades de melhoria e construir, junto aos docentes, ações de implementação das áreas tidas 
+como fragilidades. 
+ 
+5 BALANÇO CRÍTICO      
+ 
+O balanço crítico consiste na autoavaliação do planejamento e execução das ações na 
+unidade, permitindo a autoanálise da CSA sobre o que foi desenvolvido no ano de 2022. 
+Observamos que no ano de 2022 o percentual de estudantes que responderam a 
+autoavaliação foi maior do que no ano de 2021, o que denota um avanço em relação à participação 
+do corpo discente. Porém, a adesão continua abaixo de 40% do público apto a participar do 
+processo, assim, entende-se que o nível de participação aferido aponta para a necessidade de 
+aperfeiçoamento das etapas de divulgação e sensibilização junto à comunidade estudantil. Nesse 
+sentido, a CSA indica que devem ser propostas ações que permitam aos estudantes compreenderem 
+a real importância desse processo. Acreditamos que essa maior sensibilização passa pela divulgação 
+das conquistas, mudanças e melhorias que a autoavaliação promove para o Câmpus e para a 
+comunidade estudantil. Além disso, observamos que apesar das alterações realizadas na redação e 
+no número de questões da autoavaliação nos últimos anos, uma parte dessas ainda apresenta pouca 
+clareza, o que acaba gerando desinteresse por parte dos estudantes. 
+Ainda, salientamos que a mudança na apresentação dos dados - de gráficos para tabelas - 
+permitiu uma melhor visualização das informações que ficaram mais claras e fáceis de serem 
+interpretadas pela CSA. 
+Dessa forma, a CSA aponta que avanços podem ser observados tanto na obtenção das 
+informações quanto na organização dos dados no relatório. Mas, como em todo processo avaliativo 
+é preciso manter a cultura de aperfeiçoamento constante para que a autoavaliação institucional 
+tenha condições de captar as informações necessárias ao avanço da instituição em todas as 
+dimensões. 
+ 
+6 CONSIDERAÇÕES FINAIS 
+ 
+A consolidação das informações neste relatório permitiu à CSA capturar, de forma 
+expressiva, a visão da comunidade acadêmica sobres as dimensões avaliadas.  
+Noà Đasoà dosà seƌvidoƌes,à osà iteŶsà Đoŵà ŵelhoƌà avaliaçĆoà estĆoà Ŷoà eixoà͞ ávaliaçĆoà doà
+DeseŵpeŶhoà doà “eƌvidoƌ͟ ,à Ŷoà Ƌueà seà ƌefeƌeà aà postuƌaà ĠtiĐaà eà oƌieŶtaçĆoà dosà estudaŶtes,à
+fortalecendo o desempenho profissional e pessoal.  
+JĄà Ŷoà eixoà͞ ávaliaçĆoà dasà PolítiĐasà de Ensino, Internacionalização, Pesquisa, Inovação 
+TeĐŶológiĐaàeàExteŶsĆo͟ àhĄàoàeŶteŶdiŵeŶtoàgeƌalàpoƌàpaƌteàdosàseƌvidoƌesàdeàƋueàaàiŶstituiçĆoà
+proporciona o acesso à Biblioteca física e/ou virtual, Laboratórios, Ambiente Virtual de 
+Aprendizagem (AVA) e demais ferramentas de TICs para o desenvolvimento das aulas/atividades.  
+Noàeixoà͞ ávaliaçĆoàdasàPolítiĐasàdeàáteŶdiŵeŶtoàaosàEstudaŶtesàeàEgƌessos͟ ,àosàseƌvidoƌesà
+indicam que existe oportunidade de participação em programas de assistência estudantil, e que a 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 62
+08/03/2023
+N° 8001
+Pg. 186
+
+===== PAGINA 63 =====
+62 
+ 
+instituição disponibiliza ferramentas de acessibilidade aos estudantes, porém, neste mesmo eixo 
+eles apontam a inexistência de uma política permanente de acompanhamento de egressos.  
+Em relação aos itens de infraestrutura, o espaço esportivo volta aparecer como uma 
+fragilidade. 
+Quando analisamos as avaliações referentes a cada curso, observamos que todos propõem 
+melhorias para aumentar a participação e promover a correção de fragilidades identificadas a partir 
+da avaliação institucional. Uma fragilidade observada, em geral, diz respeito à contribuição do aluno 
+para o desenvolvimento do curso por meio de participação ativa nas aulas/atividades, publicações 
+científicas, pedidos de patentes, organização de eventos entre outros. Há o reconhecimento de que 
+a participação em atividades (eventos, projetos, oficinas e/ou grupos de estudo) relacionadas à área 
+do meu curso, na UFMS ou externamente, pode e deve ser ampliada. 
+Os servidores e alunos concordam que falta articulação de ações da pós-graduação com a 
+graduação, pois não temos pós-graduação presencial no Câmpus. Há também uma compreensão 
+coletiva de gargalos nas ações afirmativas de defesa e promoção dos direitos humanos e da 
+igualdade étnico-racial 
+De uma forma geral, as sugestões apresentadas pela comunidade do CPAR estão 
+relacionadas à: (i) melhor iluminação do estacionamento, principalmente no local reservado para 
+as motos; (ii) incentivar uma cultura de silêncio dentro do espaço da Biblioteca;(iii) acrescentar 
+trocador de bebê nos banheiros próximos às salas de aula; (iv) oferecer cadeiras mais confortáveis 
+nas salas de aula; (v) providenciar o mapa do campus na entrada do prédio principal; (vi) construção 
+de uma quadra poliesportiva coberta; (vii) melhoria da qualidade do serviço de internet no Câmpus. 
+Nesse sentido, a CSA acredita que este relatório possa ser um instrumento para o 
+aperfeiçoamento e correções das fragilidades e norteamento das oportunidades de melhoria 
+identificadas nas diversas dimensões avaliadas. 
+7 REFERÊNCIAS 
+ 
+BRASIL. Lei nº 10.861, de 14 de abril de 2004. Institui o Sistema Nacional de Avaliação da Educação 
+Superior – SINAES e dá outras providências. Diário Oficial da União, Brasília, DF, 15 abr. 2004. 
+Disponível em: http://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.861.htm. 
+ 
+BRASIL. Ministério da Educação. Gabinete do Ministro. Portaria no. 1.428 de 28 de dezembro de 
+2018. Dispõe sobre a oferta, por Instituições de Educação Superior - IES, de disciplinas na 
+modalidade a distância em cursos de graduação presencial. Diário Oficial da União, Brasília, DF, 31 
+dez. 2018, seção 1, p. 59.Disponível em: https://www.in.gov.br/web/dou/-/portaria-n-1-428-de-28-
+de-dezembro-de-2018-57496251 
+ 
+FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL. Conselho de Graduação. Resolução 
+COGRAD n° 550, de 20 de novembro de 2018. Aprovar o Regulamento Geral dos Cursos de 
+Graduação da Fundação Universidade Federal de Mato Grosso do Sul. Boletim de Serviço, Campo 
+Grande, 
+MS, 
+18 
+dez. 
+2018, 
+n. 
+6941, 
+p. 
+261. 
+Disponível 
+em: 
+https://cpnv.ufms.br/files/2019/02/550_Rep-Regulamento-Geral-dos-Cursos-de-Gradua-o.pdf 
+ 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 63
+08/03/2023
+N° 8001
+Pg. 187
+
+===== PAGINA 64 =====
+63 
+ 
+FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL. Conselho de Graduação. Resolução 
+no. 167, de 24 de novembro de 2010. Aprovar o Regulamento do Núcleo Docente Estruturante - 
+NDE, dos Cursos de Graduação, presenciais, da Fundação Universidade Federal de Mato Grosso do 
+Sul. Boletim de Serviço, Campo Grande, MS, 10 dez. 2010, n. 4944, p. 03. Disponível em: 
+https://diorc.ufms.br/resolucao-n-1672010/ 
+ 
+FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL. Conselho Diretor. Resolução n° 60, 
+de 21 de março de 2017. Opinar favoravelmente pelos projetos de criação e implantação das 
+Unidades da Administração Setorial, em função da extinção do Centro de Ciências Biológicas e da 
+Saúde. Boletim de Serviço, Campo Grande, MS, 27 mar. 2017, n. 6507, p. 14. Disponível em: 
+https://bse.ufms.br/bse/publicacao?id=276759. 
+ 
+FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL. Conselho Universitário. Resolução 
+no. 78, de 22 de setembro de 2011. Aprovar o REGIMENTO GERAL DA FUNDAÇÃO UNIVERSIDADE 
+FEDERAL DE MATO GROSSO DO SUL, que faz parte integrante desta Resolução. Boletim de Serviço, 
+Campo Grande, MS, 19 out. 2011, n. 5153, p. 01. Disponível em: https://www.ufms.br/wp-
+content/uploads/2017/08/78_2011-Regimento-com-altera%C3%A7%C3%B5es.pdf 
+Anexo Relatório de Autoavaliação Setorial 2022 (3897810)         SEI 23456.000822/2022-51 / pg. 64
+08/03/2023
+N° 8001
+Pg. 188
