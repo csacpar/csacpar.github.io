@@ -123,17 +123,43 @@
   }
   function carrossel(frases) {
     if (!frases || !frases.length) return '';
-    return '<div class="carrossel" tabindex="0" aria-label="Resumo em ' + frases.length + ' partes. Deslize para o lado.">' + frases.map(function (f, i) {
-      return '<div class="slide"><span class="slide-n">' + (i + 1) + ' de ' + frases.length + '</span><p>' + esc(f) + '</p></div>';
-    }).join('') + '</div><div class="pontos" aria-hidden="true">' + frases.map(function (_, i) { return '<i' + (i ? '' : ' class="on"') + '></i>'; }).join('') + '</div>';
+    var n = frases.length;
+    return '<div class="carrossel" tabindex="0" aria-label="Resumo em ' + n + ' partes. Use as setas para passar.">' + frases.map(function (f, i) {
+      return '<div class="slide"><span class="slide-n">' + (i + 1) + ' de ' + n + '</span><p>' + esc(f) + '</p></div>';
+    }).join('') + '</div><div class="car-nav"><button type="button" class="car-seta" data-dir="-1" aria-label="Card anterior" disabled>&#8249;</button><div class="pontos">' +
+      frases.map(function (_, i) { return '<button type="button" data-i="' + i + '" aria-label="Ir para o card ' + (i + 1) + '"' + (i ? '' : ' class="on" aria-current="true"') + '></button>'; }).join('') +
+      '</div><button type="button" class="car-seta" data-dir="1" aria-label="Próximo card"' + (n > 1 ? '' : ' disabled') + '>&#8250;</button></div>';
   }
   function ligaCarrosseis() {
     main.querySelectorAll('.carrossel').forEach(function (c) {
-      var pts = c.nextElementSibling ? c.nextElementSibling.querySelectorAll('i') : [];
+      var nav = c.nextElementSibling, slides = c.children, atual = 0;
+      if (!nav) return;
+      var pts = nav.querySelectorAll('.pontos button'), setas = nav.querySelectorAll('.car-seta');
+      function marca(i) {
+        atual = i;
+        pts.forEach(function (p, k) { p.classList.toggle('on', k === i); if (k === i) p.setAttribute('aria-current', 'true'); else p.removeAttribute('aria-current'); });
+        setas[0].disabled = i <= 0; setas[1].disabled = i >= slides.length - 1;
+      }
+      function vai(i) {
+        i = Math.max(0, Math.min(slides.length - 1, i));
+        var s = slides[i];
+        c.scrollTo({ left: s.offsetLeft - (c.clientWidth - s.offsetWidth) / 2, behavior: 'smooth' });
+        marca(i);
+      }
       c.addEventListener('scroll', function () {
-        var i = Math.round(c.scrollLeft / (c.firstElementChild.offsetWidth + 10));
-        pts.forEach(function (p, k) { p.classList.toggle('on', k === i); });
+        var meio = c.scrollLeft + c.clientWidth / 2, melhor = 0, dist = Infinity;
+        for (var k = 0; k < slides.length; k++) {
+          var d = Math.abs(slides[k].offsetLeft + slides[k].offsetWidth / 2 - meio);
+          if (d < dist) { dist = d; melhor = k; }
+        }
+        if (melhor !== atual) marca(melhor);
       }, { passive: true });
+      pts.forEach(function (p) { p.addEventListener('click', function () { vai(+p.dataset.i); }); });
+      setas.forEach(function (b) { b.addEventListener('click', function () { vai(atual + (+b.dataset.dir)); }); });
+      c.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') { e.preventDefault(); vai(atual + 1); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); vai(atual - 1); }
+      });
     });
   }
   function barra(it, rotExtra) {
