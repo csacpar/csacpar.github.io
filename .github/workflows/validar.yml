@@ -1,4 +1,4 @@
-name: Validar derivados
+name: Validar banco e derivados
 
 on:
   push:
@@ -13,23 +13,31 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Regenerar derivados
-        run: python3 scripts/gerar_dados.py
-      - name: Derivados versionados devem coincidir com os regenerados
+      - name: Conferir cada trecho e numero contra o texto do PDF
+        run: python3 scripts/verificar.py
+      - name: Regenerar docs/data
+        run: python3 scripts/consolidar.py
+      - name: docs/data versionado deve coincidir com o regenerado
         run: |
           python3 - <<'PY'
           import json, pathlib, subprocess, sys
-          # Compara ignorando a chave _meta.gerado_em (data do dia)
-          alterados = subprocess.run(["git","diff","--name-only","--","docs/data"],capture_output=True,text=True).stdout.split()
+          alterados = subprocess.run(["git", "status", "--porcelain", "--", "docs/data"], capture_output=True, text=True).stdout.splitlines()
           ruins = []
-          for a in alterados:
+          for linha in alterados:
+              a = linha[3:]
+              if not a.endswith(".json") or not pathlib.Path(a).exists():
+                  ruins.append(a); continue
               novo = json.loads(pathlib.Path(a).read_text(encoding="utf-8"))
-              velho = json.loads(subprocess.run(["git","show","HEAD:"+a],capture_output=True,text=True).stdout)
-              for d in (novo, velho): d.get("_meta",{}).pop("gerado_em",None)
-              if novo != velho: ruins.append(a)
+              velho_txt = subprocess.run(["git", "show", "HEAD:" + a], capture_output=True, text=True).stdout
+              if not velho_txt:
+                  ruins.append(a); continue
+              velho = json.loads(velho_txt)
+              for d in (novo, velho):
+                  if isinstance(d, dict):
+                      d.pop("_meta", None)
+              if novo != velho:
+                  ruins.append(a)
           if ruins:
-              print("Derivados desatualizados no commit:", ruins); sys.exit(1)
-          print("Derivados coerentes com a base.")
+              print("docs/data desatualizado; rode scripts/consolidar.py:", ruins); sys.exit(1)
+          print("docs/data coerente com dados/relatorios.")
           PY
-      - name: Validar
-        run: python3 scripts/validar.py
